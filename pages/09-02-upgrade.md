@@ -1,5 +1,10 @@
 # 레슨 9.2: 버전 관리와 업그레이드
 
+> **2026년 11월 기준 추가** — n8n 3.0(베타 2026-10-27, 정식 2026년 12월 초)은 breaking change를 포함하며 되돌릴 수 없습니다. 업그레이드 전에 Migration Report를 확인하고 백업하세요. 절차는 11-02절에 정리했습니다.
+>
+> 참고한 공식 문서: 3.0 breaking changes https://docs.n8n.io/changelog/v30-breaking-changes · Migration tool https://docs.n8n.io/changelog/v30-migration-tool
+
+
 ---
 
 ## n8n 버전 관리의 중요성

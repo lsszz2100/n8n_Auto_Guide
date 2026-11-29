@@ -1,5 +1,10 @@
 # 레슨 5.3: AI Agent 노드 활용
 
+> **2026년 11월 기준 추가** — AI Agent 노드는 계속 동작하지만, n8n 1.82.0부터 agent type 설정이 폐지되어 모든 노드가 Tools Agent로 동작합니다. v1 노드는 3.0에서 제거됩니다. 2026년 9월부터는 워크플로우와 나란한 **n8n Agents**가 추가되었습니다(11-03~11-05절).
+>
+> 참고한 공식 문서: AI Agent node https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent · Build and manage agents https://docs.n8n.io/build/build-and-manage-agents
+
+
 ---
 
 ## AI Agent 노드란?

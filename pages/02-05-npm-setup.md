@@ -1,5 +1,10 @@
 # 레슨 2.5: npm으로 로컬 설치
 
+> **2026년 11월 기준 추가** — n8n 3.0부터 셀프 호스팅은 Docker 기준으로 통일되었고, npm 설치와 `npx n8n`은 더 이상 지원되지 않습니다. 학습용으로 빠르게 띄우려면 공식 one-line setup 스크립트를 쓰세요. 자세한 내용은 11-01, 11-02절을 참고하세요.
+>
+> 참고한 공식 문서: n8n Blog 3.0 안내 https://blog.n8n.io/introducing-n8n-v3/ · One-line setup https://docs.n8n.io/deploy/host-n8n/install-options/one-line-setup
+
+
 ---
 
 ## npm 설치 방식의 특징
