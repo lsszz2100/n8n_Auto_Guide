@@ -1,4 +1,4 @@
-# 레슨 2.2: Cloud vs Self-Hosting 비교
+## 레슨 2.2: Cloud vs Self-Hosting 비교
 
 ---
 

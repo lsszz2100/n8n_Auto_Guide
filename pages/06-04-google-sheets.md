@@ -1,4 +1,4 @@
-# 레슨 6.4: Google Sheets 자동화
+## 레슨 6.4: Google Sheets 자동화
 
 ---
 

@@ -1,4 +1,4 @@
-# 레슨 3.7: HTTP Request 노드로 API 호출
+## 레슨 3.7: HTTP Request 노드로 API 호출
 
 ---
 

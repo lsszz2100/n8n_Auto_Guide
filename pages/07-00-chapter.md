@@ -1,4 +1,4 @@
-# 7장: ChatGPT & Claude AI 자동화 🔥
+## 7장: ChatGPT & Claude AI 자동화 🔥
 
 > 2026년 가장 뜨거운 주제 — AI를 단순 도구가 아닌 팀원으로
 

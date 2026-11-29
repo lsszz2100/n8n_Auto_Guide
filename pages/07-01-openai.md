@@ -1,4 +1,4 @@
-# 레슨 7.1: OpenAI GPT 연동하기
+## 레슨 7.1: OpenAI GPT 연동하기
 
 ---
 

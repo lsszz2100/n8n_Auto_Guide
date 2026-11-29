@@ -1,4 +1,4 @@
-# 레슨 7.2: Anthropic Claude 연동하기
+## 레슨 7.2: Anthropic Claude 연동하기
 
 ---
 
