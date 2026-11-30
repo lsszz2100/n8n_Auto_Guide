@@ -75,7 +75,7 @@ return [{
 // Telegram 노드 설정
 {
   chatId: "{{ $json.chatId }}",
-  text: `안녕하세요, ${$json.username}님! \n\n저는 업무 알림 봇입니다.\n\n사용 가능한 명령어:\n/help - 도움말\n/status - 시스템 상태\n/report - 오늘 현황`
+  text: `안녕하세요, ${$json.username}님!\n\n저는 업무 알림 봇입니다.\n\n사용 가능한 명령어:\n/help - 도움말\n/status - 시스템 상태\n/report - 오늘 현황`
 }
 ```
 

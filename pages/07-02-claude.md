@@ -643,10 +643,10 @@ try {
 }
 
 // GitHub PR 코멘트 마크다운 생성
-const severityEmoji = { critical: '[긴급]', major: '[주의]', minor: '[참고]', suggestion: '[제안]' };
+const severityMark = { critical: '[긴급]', major: '[주의]', minor: '[참고]', suggestion: '[제안]' };
 
 const issueLines = review.issues.map(issue =>
-  `${severityEmoji[issue.severity] ?? '•'} **[${issue.severity.toUpperCase()}]** \`${issue.file}\`\n  ${issue.description}\n  > 개선: ${issue.suggestion}`
+  `${severityMark[issue.severity] ?? '•'} **[${issue.severity.toUpperCase()}]** \`${issue.file}\`\n  ${issue.description}\n  > 개선: ${issue.suggestion}`
 ).join('\n\n');
 
 const positivesLines = review.positives.map(p => `- ${p}`).join('\n');
