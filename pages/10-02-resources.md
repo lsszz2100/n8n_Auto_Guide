@@ -1,7 +1,5 @@
 ## 레슨 10.2: 커뮤니티와 학습 리소스
 
----
-
 ## 공식 리소스
 
 ### n8n 공식 문서
@@ -23,8 +21,6 @@ docs.n8n.io/integrations/builtin/[노드이름]/
 docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.gmail/
 docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.openai/
 ```
-
----
 
 ## 커뮤니티
 
@@ -57,8 +53,6 @@ docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.ope
 - 실시간 질문 및 답변
 - 채널별로 주제 구분 (general, help, showcase)
 
----
-
 ## YouTube 학습 채널
 
 **영어:**
@@ -70,8 +64,6 @@ docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.ope
 - n8n 한국어 자료는 아직 많지 않음
 - 영어 자료 + 이 책으로 시작하고
 - 한국어 콘텐츠 직접 만들어서 기여하기!
-
----
 
 ## 워크플로우 템플릿
 
@@ -90,8 +82,6 @@ Sales → CRM, 리드 관리
 DevOps → CI/CD, 모니터링
 Productivity → 업무 자동화
 ```
-
----
 
 ## 도움이 되는 도구들
 
@@ -139,8 +129,6 @@ crontab.guru
   - "매주 월요일 오전 9시" → 0 9 * * 1
 ```
 
----
-
 ## 학습 경로별 추천 자료
 
 ### 자동화 전략
@@ -179,8 +167,6 @@ crontab.guru
 - "Hands-On Machine Learning" - Aurélien Géron
 ```
 
----
-
 ## n8n 관련 뉴스레터
 
 자동화 트렌드를 놓치지 않으려면:
@@ -190,8 +176,6 @@ Lenny's Newsletter - 제품 및 성장 자동화 사례
 The Batch (DeepLearning.AI) - AI 주간 업데이트
 n8n Blog RSS - n8n 공식 블로그
 ```
-
----
 
 ## 한국 자동화 커뮤니티
 
@@ -205,8 +189,6 @@ n8n Blog RSS - n8n 공식 블로그
 한국 n8n 생태계를 함께 키워가는 것도 좋습니다!
 ```
 
----
-
 ## 이 책의 업데이트
 
 ```
@@ -219,8 +201,6 @@ n8n은 빠르게 발전하는 도구입니다.
 - 댓글로 알려주세요
 - GitHub Issues로 제보해주세요
 ```
-
----
 
 ## 핵심 요약
 

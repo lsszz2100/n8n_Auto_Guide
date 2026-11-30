@@ -1,13 +1,9 @@
 ## 레슨 6.5: Notion 연동 자동화
 
----
-
 ## Notion + n8n = 강력한 지식 관리 자동화
 
 Notion은 단순한 메모 앱을 넘어 팀의 지식 베이스, 프로젝트 관리, CRM으로 활용됩니다.
 n8n과 연동하면 수동으로 입력하던 모든 것을 자동화할 수 있습니다.
-
----
 
 ## Notion 연동 설정
 
@@ -28,16 +24,12 @@ n8n이 접근할 Notion 페이지/데이터베이스에서:
 
 Credentials → Notion API → API Key (token) 입력
 
----
-
 ## Database ID 확인
 
 Notion 데이터베이스 URL에서 추출:
 ```
 https://notion.so/workspace/{DATABASE_ID}?v=...
 ```
-
----
 
 ## 주요 작업
 
@@ -90,8 +82,6 @@ https://notion.so/workspace/{DATABASE_ID}?v=...
   Page ID: {{ $json.pageId }}
 ```
 
----
-
 ## 프로젝트 1: 고객 문의 → Notion 자동 등록
 
 웹사이트 문의 폼 제출 시 Notion CRM에 자동 등록:
@@ -113,8 +103,6 @@ https://notion.so/workspace/{DATABASE_ID}?v=...
 [Slack: #crm 채널에 신규 리드 알림]
 ```
 
----
-
 ## 프로젝트 2: 할 일 자동 관리 시스템
 
 이메일, Slack 메시지 등에서 할 일을 자동으로 Notion에 추가:
@@ -131,8 +119,6 @@ https://notion.so/workspace/{DATABASE_ID}?v=...
   Link: [원본 이메일]
 ```
 
----
-
 ## 프로젝트 3: 주간 리포트 Notion 페이지 자동 생성
 
 ```
@@ -148,8 +134,6 @@ https://notion.so/workspace/{DATABASE_ID}?v=...
   Content Block 2: 신규 고객 {{ $json.newUsers }}명
   Content Block 3: 완료 프로젝트 {{ $json.completedProjects }}건
 ```
-
----
 
 ## Notion 블록 구조 이해
 
@@ -183,8 +167,6 @@ Notion 페이지는 블록(Block)으로 구성됩니다:
 }
 ```
 
----
-
 ## 프로퍼티 타입별 입력 형식
 
 | 타입 | 입력 형식 |
@@ -199,11 +181,7 @@ Notion 페이지는 블록(Block)으로 구성됩니다:
 | url | `"https://..."` |
 | email | `"user@example.com"` |
 
----
-
 ## 실전 예제 모음
-
----
 
 ### 예제 1: 회의록 자동화 (Google Meet 종료 → AI 요약 → Notion 페이지 자동 생성)
 
@@ -352,8 +330,6 @@ Notion Create Page 노드 설정:
   Children: {{ $json.children }}
 ```
 
----
-
 ### 예제 2: 프로젝트 마감일 모니터링 (D-3 이하 항목 자동 알림)
 
 Notion 프로젝트 DB에서 마감일이 3일 이내로 남은 항목을 매일 아침 자동으로 확인하고 담당자에게 슬랙 DM과 채널 메시지를 동시에 발송합니다.
@@ -469,8 +445,6 @@ const message = [
 return [{ json: { message } }];
 ```
 
----
-
 ### 예제 3: GitHub 이슈 → Notion 작업 DB 자동 동기화
 
 GitHub에서 이슈가 생성되거나 상태가 바뀌면 Notion 작업 데이터베이스에 자동으로 반영됩니다. 개발팀은 GitHub, 기획팀은 Notion에서 같은 데이터를 보게 됩니다.
@@ -582,8 +556,6 @@ return [{
     완료일 (date): { "start": "{{ $now.toFormat('yyyy-MM-dd') }}" }
 ```
 
----
-
 ## 페이지 블록 내용 읽기
 
 Notion 페이지의 본문 텍스트(블록)를 가져올 때는 "Get Child Blocks" 작업을 사용합니다.
@@ -622,8 +594,6 @@ return [{ json: { fullText: textLines.join('\n') } }];
     ↓
 [Slack: 요약 전송]
 ```
-
----
 
 ## 에러 처리
 
@@ -671,8 +641,6 @@ Get All 후 결과가 없으면 다음 단계를 건너뜁니다:
 [Wait: 0.5초]   ← Notion API 초당 3회 제한 방지
 ```
 
----
-
 ## 실용 팁
 
 ### Database ID vs Page ID 구분
@@ -714,8 +682,6 @@ const merged = [...existingTags, newTag].filter(
 
 return [{ json: { tags: merged } }];
 ```
-
----
 
 ## 핵심 요약
 

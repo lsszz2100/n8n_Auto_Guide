@@ -4,17 +4,12 @@
 >
 > 참고한 공식 문서: n8n Blog 3.0 안내 https://blog.n8n.io/introducing-n8n-v3/ · One-line setup https://docs.n8n.io/deploy/host-n8n/install-options/one-line-setup
 
-
----
-
 ## npm 설치 방식의 특징
 
 npm(Node Package Manager)으로 n8n을 설치하는 방식은:
 - 장점: 가장 간단한 로컬 설치, 빠른 시작
 - 단점: Node.js 버전 관리가 필요, 운영 환경에는 부적합
 - 추천 사용: 로컬 개발, 학습, 테스트
-
----
 
 ## 사전 요구사항
 
@@ -45,8 +40,6 @@ Windows:
 2. LTS 버전 다운로드 및 설치
 3. 명령 프롬프트(CMD)에서 `node --version` 확인
 
----
-
 ## n8n 설치
 
 ```bash
@@ -58,8 +51,6 @@ n8n --version
 ```
 
 > Note: 설치에 2~5분 정도 소요됩니다.
-
----
 
 ## n8n 실행
 
@@ -81,8 +72,6 @@ Press "o" to open in Browser, "q" to quit
 ```
 
 브라우저에서 `http://localhost:5678` 접속하면 n8n이 열립니다!
-
----
 
 ## 환경 변수 설정
 
@@ -115,8 +104,6 @@ EOF
 | `DB_TYPE` | 데이터베이스 타입 | `sqlite` |
 | `N8N_LOG_LEVEL` | 로그 레벨 | `info` |
 
----
-
 ## 자동 시작 설정 (PM2 사용)
 
 로컬에서 n8n을 항상 실행 상태로 유지하려면 PM2를 사용합니다:
@@ -139,8 +126,6 @@ pm2 status
 pm2 logs n8n
 ```
 
----
-
 ## n8n 업데이트
 
 ```bash
@@ -156,8 +141,6 @@ npm install -g n8n@1.x.x
 
 > 주의: 업데이트 전에 워크플로우를 반드시 백업하세요!
 
----
-
 ## 데이터 저장 위치
 
 npm으로 설치한 n8n의 데이터는 다음 위치에 저장됩니다:
@@ -169,8 +152,6 @@ npm으로 설치한 n8n의 데이터는 다음 위치에 저장됩니다:
 - `database.sqlite`: 워크플로우, 크리덴셜, 실행 기록
 - `config`: 설정 파일
 
----
-
 ## 데이터 백업
 
 ```bash
@@ -181,11 +162,10 @@ cp -r ~/.n8n ~/.n8n_backup_$(date +%Y%m%d)
 Copy-Item -Recurse "$env:USERPROFILE\.n8n" "$env:USERPROFILE\.n8n_backup"
 ```
 
----
-
 ## 문제 해결
 
 ### "command not found: n8n"
+
 ```bash
 # npm 전역 바이너리 경로 확인
 npm bin -g
@@ -195,6 +175,7 @@ export PATH="$(npm bin -g):$PATH"
 ```
 
 ### Node.js 버전 오류
+
 ```bash
 # 현재 버전 확인
 node --version
@@ -204,12 +185,11 @@ nvm use 20
 ```
 
 ### 포트 충돌
+
 ```bash
 # 다른 포트로 실행
 N8N_PORT=5679 n8n start
 ```
-
----
 
 ## Docker vs npm: 무엇을 선택?
 
@@ -219,8 +199,6 @@ N8N_PORT=5679 n8n start
 | 로컬 개발/학습 | npm |
 | 팀 환경 | Docker Compose |
 | 단순 테스트 | npm |
-
----
 
 ## 핵심 요약
 

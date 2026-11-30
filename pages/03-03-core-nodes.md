@@ -1,14 +1,10 @@
 ## 레슨 3.3: 핵심 노드 탐색
 
----
-
 ## 핵심 노드란?
 
 핵심 노드(Core Nodes)는 특정 앱에 종속되지 않고 데이터 처리, 로직 제어, 흐름 관리에 사용되는 범용 노드들입니다.
 
 이 노드들을 마스터하면 어떤 워크플로우든 만들 수 있게 됩니다.
-
----
 
 ## 1. Edit Fields (Set) — 데이터 생성 및 변환
 
@@ -36,10 +32,9 @@
 - Include in Output을 "No Other Fields"로 설정
 
 ### 고급 옵션
+
 - Dot notation: 중첩 객체 생성 가능
   - `customer.name` → `{ "customer": { "name": "..." } }`
-
----
 
 ## 2. IF — 조건 분기
 
@@ -64,6 +59,7 @@
 | 배열 | contains, length |
 
 ### 복합 조건
+
 - AND: 모든 조건이 참이어야 함
 - OR: 하나라도 참이면 됨
 
@@ -75,8 +71,6 @@
 True → VIP 처리
 False → 일반 처리
 ```
-
----
 
 ## 3. Switch — 다중 분기
 
@@ -98,8 +92,6 @@ Switch 노드:
 - 조건 3: subject contains "문의" → CS팀 경로
 - Default → 기타 경로
 ```
-
----
 
 ## 4. Merge — 데이터 합치기
 
@@ -127,8 +119,6 @@ Merge by Key: email
 Output: { "email": "hong@test.com", "name": "홍길동", "purchases": 5 }
 ```
 
----
-
 ## 5. Split Out — 배열을 개별 아이템으로 분리
 
 용도: 하나의 아이템 안에 있는 배열을 여러 개의 아이템으로 변환
@@ -149,8 +139,6 @@ Split Out: users 필드 기준
 
 각 아이템을 개별적으로 처리해야 할 때 사용합니다.
 
----
-
 ## 6. Aggregate — 여러 아이템을 하나로 묶기
 
 용도: Split Out의 반대. 여러 아이템을 하나의 아이템으로 합치기
@@ -168,8 +156,6 @@ Aggregate: email 필드를 배열로 수집
 출력 (1개 아이템):
 { "email": ["hong@test.com", "kim@test.com", "lee@test.com"] }
 ```
-
----
 
 ## 7. Filter — 조건에 맞는 아이템만 통과
 
@@ -190,8 +176,6 @@ Filter: active equals true
 { "name": "이영희", "active": true }
 ```
 
----
-
 ## 8. Sort — 데이터 정렬
 
 용도: 특정 필드를 기준으로 아이템 정렬
@@ -200,8 +184,6 @@ Filter: active equals true
 예: 구매 금액 높은 순서로 정렬
     날짜 오래된 순서로 정렬
 ```
-
----
 
 ## 9. Limit — 처리 개수 제한
 
@@ -212,15 +194,11 @@ Filter: active equals true
     무한 루프 방지
 ```
 
----
-
 ## 10. Loop Over Items — 반복 처리
 
 용도: 대량의 아이템을 배치(batch) 단위로 처리
 
 API 호출 횟수 제한이 있을 때 일정 단위로 나누어 처리하거나, 각 아이템에 대해 순차적으로 작업을 수행할 때 사용합니다.
-
----
 
 ## 11. Wait — 일시 정지
 
@@ -232,8 +210,6 @@ API 호출 횟수 제한이 있을 때 일정 단위로 나누어 처리하거�
 - 이메일 발송 후 1시간 뒤 팔로업 체크
 ```
 
----
-
 ## 12. No Operation (No Op) — 아무것도 안 하기
 
 용도: 플레이스홀더, 디버깅, 특정 분기의 종점
@@ -242,28 +218,27 @@ API 호출 횟수 제한이 있을 때 일정 단위로 나누어 처리하거�
 사용 예시: IF 노드에서 False 경로를 일단 No Op으로 연결하고 나중에 개발
 ```
 
----
-
 ## 핵심 노드 조합 패턴
 
 ### 패턴 1: 필터 → 처리
+
 ```
 [Webhook] → [Filter: 활성 사용자만] → [Gmail: 이메일 발송]
 ```
 
 ### 패턴 2: 조건 분기 → 각각 처리
+
 ```
 [Gmail Trigger] → [IF: VIP 여부] → True: [VIP 처리]
                                   → False: [일반 처리]
 ```
 
 ### 패턴 3: 다중 소스 합치기
+
 ```
 [Webhook] ──────────►[Merge]──►[처리]
 [Google Sheets] ────►
 ```
-
----
 
 ## 핵심 요약
 

@@ -1,7 +1,5 @@
 ## 레슨 8.3: 커스텀 노드 개발
 
----
-
 ## 커스텀 노드가 필요한 경우
 
 n8n은 400개 이상의 내장 노드를 제공하지만, 특수한 상황에서는 직접 노드를 만들어야 합니다:
@@ -10,8 +8,6 @@ n8n은 400개 이상의 내장 노드를 제공하지만, 특수한 상황에서
 - 복잡한 로직을 매번 Code 노드로 작성하기 불편할 때
 - 팀 내에서 공통으로 사용하는 기능을 노드로 패키징할 때
 - n8n 커뮤니티에 오픈소스 노드로 기여하고 싶을 때
-
----
 
 ## 개발 환경 설정
 
@@ -42,8 +38,6 @@ my-n8n-node/
 ├── package.json
 └── tsconfig.json
 ```
-
----
 
 ## 기본 노드 구조
 
@@ -149,8 +143,6 @@ export class MyService implements INodeType {
 }
 ```
 
----
-
 ## 크리덴셜 정의
 
 ```typescript
@@ -182,8 +174,6 @@ export class MyServiceApi implements ICredentialType {
   ];
 }
 ```
-
----
 
 ## 실전 예시: 사내 ERP 연동 노드
 
@@ -228,8 +218,6 @@ properties: [
 ]
 ```
 
----
-
 ## 노드 빌드 및 설치
 
 ```bash
@@ -257,8 +245,6 @@ services:
     environment:
       - N8N_CUSTOM_EXTENSIONS=/home/node/.n8n/custom
 ```
-
----
 
 ## npm 패키지로 배포
 
@@ -292,8 +278,6 @@ npm publish
 # Settings → Community Nodes → Install
 # 패키지명: n8n-nodes-myservice
 ```
-
----
 
 ## 고급 기능
 
@@ -351,8 +335,6 @@ async execute(this: IExecuteFunctions): Promise<INodeExecutionData[][]> {
 }
 ```
 
----
-
 ## 동적 옵션 로딩 (loadOptions)
 
 드롭다운 항목을 API에서 동적으로 불러오는 기능:
@@ -393,8 +375,6 @@ methods = {
 }
 ```
 
----
-
 ## 에러 처리
 
 노드 내에서 에러를 올바르게 처리하는 방법:
@@ -432,8 +412,6 @@ async execute(this: IExecuteFunctions): Promise<INodeExecutionData[][]> {
   return [returnData];
 }
 ```
-
----
 
 ## 노드 테스트
 
@@ -499,8 +477,6 @@ npm test
 # 커버리지 포함
 npm test -- --coverage
 ```
-
----
 
 ## 핵심 요약
 

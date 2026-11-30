@@ -1,7 +1,5 @@
 ## 레슨 6.7: 웹훅 기반 자동화
 
----
-
 ## 웹훅이 핵심인 이유
 
 웹훅은 n8n의 심장입니다. 외부 세계와 n8n을 연결하는 가장 실시간적이고 효율적인 방법입니다.
@@ -12,8 +10,6 @@
 - 고객이 폼을 제출했을 때 즉시 처리
 - IoT 디바이스에서 데이터 수신
 - 내부 시스템 간 이벤트 통신
-
----
 
 ## 웹훅 URL 구조
 
@@ -30,8 +26,6 @@ https://your-n8n.com/webhook/{path}
 → 워크플로우가 활성화되어 있어야 동작
 → 실제 서비스에 사용
 ```
-
----
 
 ## 프로젝트 1: 주문 처리 웹훅 시스템
 
@@ -65,8 +59,6 @@ https://your-n8n.com/webhook/{path}
     ↓
 [Google Sheets: 주문 로그 기록]
 ```
-
----
 
 ## 웹훅 보안 강화
 
@@ -132,8 +124,6 @@ if (!allowedIPs.includes(clientIP)) {
 }
 ```
 
----
-
 ## 웹훅 응답 처리
 
 외부 서비스는 웹훅에 대한 응답을 기다립니다. 너무 오래 걸리면 타임아웃 에러가 발생합니다.
@@ -147,8 +137,6 @@ if (!allowedIPs.includes(clientIP)) {
     ↓
 [실제 처리 로직]  ← 비동기로 계속 처리
 ```
-
----
 
 ## 웹훅 재시도 처리
 
@@ -171,8 +159,6 @@ await markAsProcessed(processedKey);
 
 return [{ json: { status: 'processing', eventId, ...$json } }];
 ```
-
----
 
 ## 웹훅 테스트 도구
 
@@ -200,11 +186,7 @@ curl -X POST https://your-n8n.com/webhook-test/order-new \
   -d '{"orderId": "ORD-001", "customerName": "홍길동", "amount": 75000}'
 ```
 
----
-
 ## 실전 예제 모음
-
----
 
 ### 예제 1: 쇼핑몰 결제 완료 Webhook → 재고 차감 + 배송 준비 + 영수증 발송
 
@@ -353,8 +335,6 @@ const message = [
 
 return [{ json: { message } }];
 ```
-
----
 
 ### 예제 2: GitHub Webhook → PR 생성 시 Slack 알림 + 리뷰어 자동 지정
 
@@ -523,8 +503,6 @@ const message = [
 
 return [{ json: { message } }];
 ```
-
----
 
 ### 예제 3: 폼 제출 → 데이터 검증 + DB 저장 + 확인 이메일
 
@@ -717,8 +695,6 @@ Gmail 오류 안내 이메일 노드 (유효성 검사 실패 시):
 
     감사합니다.
 ```
-
----
 
 ## 핵심 요약
 

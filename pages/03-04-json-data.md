@@ -1,7 +1,5 @@
 ## 레슨 3.4: JSON과 데이터 구조 이해
 
----
-
 ## JSON은 왜 알아야 하나요?
 
 n8n에서 노드와 노드 사이를 흐르는 모든 데이터는 JSON 형식입니다.
@@ -15,8 +13,6 @@ JSON을 이해하면:
 - 데이터 패널을 완전히 읽을 수 있음
 - 원하는 데이터를 자유롭게 꺼낼 수 있음
 - 복잡한 워크플로우도 자신 있게 만들 수 있음
-
----
 
 ## JSON 기초
 
@@ -51,8 +47,6 @@ JSON(JavaScript Object Notation)은 데이터를 표현하는 표준 형식입�
 }
 ```
 
----
-
 ## JSON의 6가지 데이터 타입
 
 | 타입 | 예시 | 설명 |
@@ -63,8 +57,6 @@ JSON(JavaScript Object Notation)은 데이터를 표현하는 표준 형식입�
 | null | `null` | 빈 값 |
 | 배열 | `["사과", "배"]` | 대괄호 |
 | 객체 | `{"name": "홍길동"}` | 중괄호 |
-
----
 
 ## 중첩 객체 (Nested Objects)
 
@@ -92,8 +84,6 @@ n8n에서 접근하는 방법:
 - `$json.address.city` → `"서울"`
 - `$json.contacts.email` → `"hong@example.com"`
 
----
-
 ## 배열 (Arrays)
 
 여러 데이터를 순서대로 담는 구조입니다.
@@ -113,8 +103,6 @@ n8n에서 배열 접근:
 - `$json.tags[0]` → `"긴급"` (0번 인덱스)
 - `$json.users[1].name` → `"김철수"`
 - `$json.tags.length` → `3` (배열 길이)
-
----
 
 ## n8n에서 데이터가 흐르는 방식
 
@@ -144,13 +132,12 @@ n8n의 모든 노드는 아이템 배열로 데이터를 주고받습니다.
 
 > 표현식에서 `$json`을 사용하면 현재 아이템의 `json` 부분을 의미합니다.
 
----
-
 ## 데이터 패널 읽기
 
 워크플로우 실행 후 노드를 클릭하면 데이터 패널이 나타납니다.
 
 ### JSON 보기 모드
+
 ```
 {
   "name": "홍길동",
@@ -166,6 +153,7 @@ n8n의 모든 노드는 아이템 배열로 데이터를 주고받습니다.
 | 홍길동 | hong@test.com | 75000 |
 
 ### 스키마 보기 모드
+
 데이터 구조를 트리 형태로 확인:
 ```
 ▼ { }
@@ -173,8 +161,6 @@ n8n의 모든 노드는 아이템 배열로 데이터를 주고받습니다.
   ├── email: "hong@test.com"
   └── amount: 75000
 ```
-
----
 
 ## 실습: 데이터 구조 분석
 
@@ -213,31 +199,31 @@ n8n의 모든 노드는 아이템 배열로 데이터를 주고받습니다.
 5. `$json.items[1].qty` → `2`
 6. `$json.total` → `310000`
 
----
-
 ## 자주 사용하는 JSON 조작 패턴
 
 ### 값이 있는지 확인
+
 ```javascript
 $json.email !== null && $json.email !== undefined
 ```
 
 ### 빈 배열 확인
+
 ```javascript
 $json.items.length > 0
 ```
 
 ### 배열에서 특정 항목 찾기 (Code 노드에서)
+
 ```javascript
 const vipItem = $json.items.find(item => item.product === '키보드');
 ```
 
 ### 배열 값 합계 계산 (Code 노드에서)
+
 ```javascript
 const total = $json.items.reduce((sum, item) => sum + item.price * item.qty, 0);
 ```
-
----
 
 ## 핵심 요약
 

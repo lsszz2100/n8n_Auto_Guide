@@ -1,7 +1,5 @@
 ## 레슨 6.3: Telegram 봇 만들기
 
----
-
 ## Telegram 봇의 장점
 
 Telegram 봇은 다음 이유로 매우 인기 있습니다:
@@ -9,8 +7,6 @@ Telegram 봇은 다음 이유로 매우 인기 있습니다:
 - **빠름**: 실시간 메시지 전달
 - **강력함**: 버튼, 이미지, 파일, 인라인 키보드 지원
 - **간편함**: BotFather로 1분 안에 봇 생성
-
----
 
 ## 봇 생성 (BotFather)
 
@@ -24,8 +20,6 @@ Telegram 봇은 다음 이유로 매우 인기 있습니다:
 
 Credentials → Telegram API → Access Token 입력 (BotFather에서 받은 토큰)
 
----
-
 ## 봇 Chat ID 확인
 
 메시지를 보낼 대상의 Chat ID가 필요합니다.
@@ -36,8 +30,6 @@ Credentials → Telegram API → Access Token 입력 (BotFather에서 받은 토
    https://api.telegram.org/bot{TOKEN}/getUpdates
 3. 응답에서 "chat":{"id": 123456789} 확인
 ```
-
----
 
 ## 프로젝트 1: 명령어 기반 봇
 
@@ -87,8 +79,6 @@ return [{
 }
 ```
 
----
-
 ## 프로젝트 2: 인라인 키보드 봇
 
 버튼을 클릭으로 메뉴를 탐색하는 인터랙티브 봇:
@@ -123,8 +113,6 @@ return [{
   ├── "report_week" → [주간 리포트 워크플로우]
   └── "help" → [도움말 발송]
 ```
-
----
 
 ## 프로젝트 3: 주문 알림 봇
 
@@ -162,8 +150,6 @@ return [{
 }];
 ```
 
----
-
 ## 프로젝트 4: 파일 전송 봇
 
 자동 생성된 리포트 파일을 Telegram으로 전송:
@@ -180,8 +166,6 @@ return [{
   File: {{ $binary.data }}
   Caption: "오늘의 일일 리포트입니다."
 ```
-
----
 
 ## 봇 보안 설정
 
@@ -204,8 +188,6 @@ if (!allowedUsers.includes(userId)) {
 
 return [{ json: { action: 'allow', ...$json } }];
 ```
-
----
 
 ## 핵심 요약
 

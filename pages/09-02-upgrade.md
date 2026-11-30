@@ -4,9 +4,6 @@
 >
 > 참고한 공식 문서: 3.0 breaking changes https://docs.n8n.io/changelog/v30-breaking-changes · Migration tool https://docs.n8n.io/changelog/v30-migration-tool
 
-
----
-
 ## n8n 버전 관리의 중요성
 
 n8n은 활발히 개발되는 오픈소스 프로젝트로, 매주 새 버전이 릴리즈됩니다.
@@ -22,8 +19,6 @@ n8n은 활발히 개발되는 오픈소스 프로젝트로, 매주 새 버전이
 - 노드 API 변경
 - DB 스키마 변경 (마이그레이션 필요)
 
----
-
 ## 현재 버전 확인
 
 ```bash
@@ -36,8 +31,6 @@ n8n --version
 # UI에서 확인
 Settings → About n8n
 ```
-
----
 
 ## 릴리즈 노트 확인
 
@@ -56,8 +49,6 @@ Settings → About n8n
    (중간 버전 건너뛰기 주의)
 ```
 
----
-
 ## 업그레이드 전 준비
 
 ```bash
@@ -74,8 +65,6 @@ echo "업그레이드 일시: $(date)" >> upgrade-notes.txt
 # 4단계: 테스트 환경에서 먼저 업그레이드
 # (가능하다면)
 ```
-
----
 
 ## Docker로 업그레이드
 
@@ -106,8 +95,6 @@ docker run -d \
 docker logs -f n8n
 ```
 
----
-
 ## Docker Compose로 업그레이드
 
 ```yaml
@@ -128,8 +115,6 @@ docker-compose up -d
 docker-compose logs -f n8n
 ```
 
----
-
 ## npm으로 업그레이드
 
 ```bash
@@ -142,8 +127,6 @@ npm install -g n8n@1.85.0
 # 설치 후 확인
 n8n --version
 ```
-
----
 
 ## 단계별 업그레이드 (대규모 버전 점프)
 
@@ -158,8 +141,6 @@ n8n --version
 2. 워크플로우 동작 확인
 3. 문제 없으면 다음 단계
 ```
-
----
 
 ## 업그레이드 후 검증
 
@@ -196,8 +177,6 @@ echo "✅ 활성 워크플로우: $ACTIVE_COUNT"
 echo "=== 검증 완료 ==="
 ```
 
----
-
 ## 롤백 방법
 
 업그레이드 후 문제 발생 시:
@@ -219,8 +198,6 @@ docker run -d \
 pg_restore -d n8n n8n-backup-before-upgrade.dump
 ```
 
----
-
 ## 자동 업그레이드 설정 (n8n Cloud)
 
 n8n Cloud 사용자는 자동 업그레이드 옵션 있음:
@@ -231,8 +208,6 @@ Settings → Updates
 → "Update Window": 새벽 2시-4시 (트래픽 적은 시간)
 → "Update Type": Minor versions only (안정성 우선)
 ```
-
----
 
 ## 버전 고정 전략
 
@@ -245,8 +220,6 @@ Settings → Updates
 
 업그레이드 주기: 월 1회 (보안 패치는 즉시)
 ```
-
----
 
 ## 핵심 요약
 

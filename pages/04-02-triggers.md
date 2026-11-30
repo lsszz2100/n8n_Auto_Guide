@@ -1,12 +1,8 @@
 ## 레슨 4.2: 트리거 종류와 실전 활용
 
----
-
 ## 트리거 고급 활용
 
 3장에서 트리거의 종류를 배웠다면, 이번 레슨에서는 실전에서 어떻게 활용하는지 상세히 다룹니다.
-
----
 
 ## Schedule Trigger 고급 활용
 
@@ -47,8 +43,6 @@ Schedule: 0 9 * * 1-5 (평일 오전 9시)
 [Slack: 채널에 리포트 발송]
 ```
 
----
-
 ## Webhook Trigger 심화
 
 ### URL 구조 이해
@@ -63,6 +57,7 @@ https://your-n8n.com/webhook/{path}
 ### Webhook 보안
 
 #### 방법 1: Header 인증
+
 발신자가 헤더에 비밀 키를 포함하여 전송:
 ```
 X-Secret-Key: my-secret-key-12345
@@ -78,11 +73,13 @@ if (secretKey !== 'my-secret-key-12345') {
 ```
 
 #### 방법 2: n8n Basic Auth
+
 Webhook 노드 설정:
 - Authentication: Basic Auth
 - Username/Password 설정
 
 #### 방법 3: JWT 검증
+
 더 강력한 보안이 필요한 경우 JWT 토큰 검증 사용
 
 ### Webhook 응답 커스터마이즈
@@ -101,8 +98,6 @@ Webhook 노드 설정:
 }
 ```
 
----
-
 ## 다중 트리거 패턴
 
 하나의 워크플로우를 여러 방법으로 시작할 수 없지만, 같은 서브 워크플로우를 다양한 트리거에서 호출하는 패턴을 사용할 수 있습니다.
@@ -114,8 +109,6 @@ Webhook 노드 설정:
 워크플로우 B (Schedule 트리거) ─────────►
 워크플로우 C (Gmail 트리거) ────────────►
 ```
-
----
 
 ## 트리거별 비용/효율 분석
 
@@ -134,8 +127,6 @@ Polling → Webhook으로 바꾸면:
 - 이메일이 실제로 왔을 때만 실행
 - 하루 20통 이메일 기준: 월 600회 (vs 8,640회)
 - 93% 절약
-
----
 
 ## 스마트 트리거 패턴
 
@@ -169,8 +160,6 @@ Schedule로 트리거하되, 특정 조건에서만 실제 처리:
                          ↓ 없음
                       [종료]
 ```
-
----
 
 ## 실전 예제: 완전한 Webhook 주문 처리 시스템
 
@@ -231,8 +220,6 @@ async function notifyN8n(orderData) {
 [Respond to Webhook: {"success": true, "orderId": "..."}]
 ```
 
----
-
 ## Gmail Polling → Pub/Sub Webhook 전환 방법
 
 n8n Cloud 사용 횟수를 93% 절약하는 방법입니다.
@@ -266,8 +253,6 @@ Gmail → Google Pub/Sub → n8n Webhook → 이메일 처리
 
 3. n8n Webhook으로 Pub/Sub 메시지 수신 처리
 ```
-
----
 
 ## 핵심 요약
 

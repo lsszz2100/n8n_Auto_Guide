@@ -1,15 +1,11 @@
 ## 레슨 4.4: Loop와 반복 처리
 
----
-
 ## n8n에서의 반복 처리
 
 n8n에서 반복 처리는 두 가지 방식으로 동작합니다:
 
 1. 자동 반복: 아이템 배열의 각 항목에 대해 노드가 자동 실행
 2. 명시적 루프: Loop Over Items 노드로 직접 반복 제어
-
----
 
 ## 자동 반복: 아이템별 처리
 
@@ -23,8 +19,6 @@ n8n에서 반복 처리는 두 가지 방식으로 동작합니다:
 ```
 
 별도의 루프 설정 없이 각 사용자에게 이메일이 자동으로 발송됩니다.
-
----
 
 ## Split In Batches (Loop Over Items)
 
@@ -60,8 +54,6 @@ Split In Batches 노드로 배치 단위로 처리하세요.
 // Gmail: 이메일 발송
 // 총 500명: 10배치 × 50명 × 1초 간격 = 약 10초 완료
 ```
-
----
 
 ## 실전 루프 패턴
 
@@ -123,8 +115,6 @@ API 호출 실패 시 최대 3번까지 재시도:
                 └── False → 다시 Wait으로 (루프)
 ```
 
----
-
 ## Code 노드에서의 반복 처리
 
 복잡한 반복 로직은 Code 노드의 JavaScript로 처리:
@@ -149,8 +139,6 @@ for (const item of items) {
 
 return results;
 ```
-
----
 
 ## 무한 루프 방지
 
@@ -180,8 +168,6 @@ return {
   }
 };
 ```
-
----
 
 ## 지수 백오프(Exponential Backoff) 재시도
 
@@ -225,9 +211,7 @@ return [{
   False → Dead Letter Queue
 ```
 
----
-
-## $workflow.setStaticData() — 실행 간 상태 유지
+## `$workflow.setStaticData(`) — 실행 간 상태 유지
 
 워크플로우 실행이 끝나도 데이터를 보존하고 싶을 때 사용합니다.
 
@@ -256,8 +240,6 @@ return newItems;
 - 실행 횟수 추적: 주간 누적 처리 건수
 - 임시 캐시: 자주 조회하는 설정값 저장
 
----
-
 ## 병렬 처리 vs 순차 처리
 
 ### 순차 처리 (기본)
@@ -271,8 +253,6 @@ return newItems;
 여러 아이템을 동시에 처리합니다.
 - 빠르지만 주의 필요
 - n8n에서는 Execute Workflow 노드의 "Execute in parallel" 옵션 사용
-
----
 
 ## 핵심 요약
 

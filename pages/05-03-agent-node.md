@@ -4,9 +4,6 @@
 >
 > 참고한 공식 문서: AI Agent node https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent · Build and manage agents https://docs.n8n.io/build/build-and-manage-agents
 
-
----
-
 ## AI Agent 노드란?
 
 AI Agent 노드는 n8n에서 가장 강력한 AI 노드입니다. 단순히 AI에 질문하고 답을 받는 것이 아니라, AI가 **여러 도구를 사용하며 자율적으로 작업을 수행**합니다.
@@ -21,8 +18,6 @@ AI Agent 노드는 n8n에서 가장 강력한 AI 노드입니다. 단순히 AI�
 일반 LLM 노드:   질문 → 답변 (1회성)
 AI Agent 노드:   목표 → [계획] → [도구 실행] → [결과 확인] → [반복] → 최종 완료
 ```
-
----
 
 ## AI Agent 노드의 3대 구성 요소
 
@@ -82,8 +77,6 @@ Brain 연결 방법:
 - **Redis Chat Memory**: 빠른 캐시 기반 메모리
 - **Vector Store Memory**: 의미 기반 장기 기억
 
----
-
 ## AI Agent 노드 설정
 
 ### 기본 설정
@@ -141,8 +134,6 @@ Brain 연결 방법:
 4. 해결책 제시
 ```
 
----
-
 ## 도구(Tools) 상세 연결 방법
 
 ### HTTP Request Tool로 사용자 정의 API 연결
@@ -179,8 +170,6 @@ AI는 이 설명을 보고 언제 이 도구를 사용해야 하는지 판단합
    - Spreadsheet: 대상 스프레드시트
    - Operation: Read/Append/Update
 ```
-
----
 
 ## 실전 예시: 고객 문의 처리 에이전트
 
@@ -275,8 +264,6 @@ LIMIT 3;
   운송장 번호: 123456789 (CJ대한통운 사이트에서 실시간 확인 가능)
 ```
 
----
-
 ## 도구 Description 작성 원칙
 
 AI는 도구 Description을 읽고 언제 어떤 도구를 쓸지 결정합니다. 설명이 모호하면 잘못된 도구를 선택하거나 아예 사용하지 않을 수 있습니다.
@@ -302,8 +289,6 @@ Description 작성 4가지 요소:
 2. 어떤 정보를 얻을 수 있는지
 3. 언제 사용해야 하는지
 4. 필요한 파라미터
-
----
 
 ## Vector Store를 도구로 연결 (RAG)
 
@@ -346,8 +331,6 @@ AI 에이전트가 회사 내부 문서, FAQ, 제품 매뉴얼을 검색하게 �
   Final Answer: "구매 후 30일 이내 미개봉 상품은 반품이 가능합니다..."
 ```
 
----
-
 ## 고급 설정
 
 ### Max Iterations 조정
@@ -364,8 +347,6 @@ AI 에이전트가 회사 내부 문서, FAQ, 제품 매뉴얼을 검색하게 �
 OFF: 최종 답변만 반환 (일반적인 사용)
 ON: 각 도구 실행 과정도 반환 (디버깅/감사 목적)
 ```
-
----
 
 ## 핵심 요약
 

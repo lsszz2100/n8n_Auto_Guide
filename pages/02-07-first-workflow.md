@@ -1,7 +1,5 @@
 ## 레슨 2.7: 첫 번째 워크플로우 만들기
 
----
-
 ## 목표: 5분 안에 작동하는 워크플로우 완성
 
 이번 레슨에서는 실제로 작동하는 첫 번째 워크플로우를 만들어 봅니다.
@@ -16,8 +14,6 @@
 
 *2026년 11월 기준 14,000건이 넘는 템플릿이 공개되어 있습니다. 검색과 분류로 쓰임새를 좁힌 뒤 복제하면 됩니다.*
 
----
-
 ## 프로젝트: "나만의 환영 메시지 생성기"
 
 ### 완성된 워크플로우 구조
@@ -26,8 +22,6 @@
 [Manual Trigger] → [Set Fields] → [Code Node]
 ```
 
----
-
 ## 단계별 가이드
 
 ### STEP 1: 새 워크플로우 만들기
@@ -35,8 +29,6 @@
 1. n8n 접속 후 "+ New Workflow" 클릭
 2. 상단 이름 클릭 → "나의 첫 번째 워크플로우"로 변경
 3. `Ctrl + S`로 저장
-
----
 
 ### STEP 2: Manual Trigger 추가
 
@@ -51,8 +43,6 @@ Manual Trigger는 버튼을 클릭하면 워크플로우를 시작하는 트리�
 ```
 [⚡ Manual Trigger]
 ```
-
----
 
 ### STEP 3: Edit Fields(Set) 노드 추가
 
@@ -79,8 +69,6 @@ Mode: Manual Mapping 선택
 ```
 [⚡ Manual Trigger] → [✏️ Edit Fields]
 ```
-
----
 
 ### STEP 4: Code 노드 추가
 
@@ -117,15 +105,11 @@ return [{
 [⚡ Manual Trigger] → [✏️ Edit Fields] → [💛 Code]
 ```
 
----
-
 ### STEP 5: 워크플로우 실행하기
 
 1. 상단의 "Execute Workflow" 버튼 클릭 (또는 `Ctrl + Enter`)
 2. Manual Trigger 노드에 "Execute step" 버튼이 나타남
 3. 클릭!
-
----
 
 ### STEP 6: 결과 확인
 
@@ -141,8 +125,6 @@ Code 노드를 클릭하면 Output 탭에서 결과를 볼 수 있습니다:
 ```
 
 축하합니다! 첫 번째 워크플로우가 완성되었습니다!
-
----
 
 ## 심화: Webhook으로 업그레이드
 
@@ -172,24 +154,23 @@ http://localhost:5678/webhook-test/greeting
 
 브라우저 주소창에 이 URL을 붙여넣으면 워크플로우가 실행되고 JSON 결과가 반환됩니다!
 
----
-
 ## 워크플로우 저장 및 공유
 
 ### 내보내기 (Export)
+
 1. 편집기 우측 상단 "..." 메뉴
 2. "Download" 클릭
 3. JSON 파일로 저장됨
 
 ### 가져오기 (Import)
+
 1. 대시보드에서 "Import from file"
 2. 또는 편집기에서 "..." → "Import"
 
 ### 워크플로우 복제
+
 1. 워크플로우 목록에서 우클릭
 2. "Duplicate" 선택
-
----
 
 ## 다음 단계로
 
@@ -200,8 +181,6 @@ http://localhost:5678/webhook-test/greeting
 - 실제 서비스(Gmail, Slack 등)와 연결하기
 - 조건 분기와 루프 처리
 - 에러 핸들링
-
----
 
 ## 핵심 요약
 

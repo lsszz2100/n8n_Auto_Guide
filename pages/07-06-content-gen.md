@@ -1,14 +1,10 @@
 ## 레슨 7.6: AI 콘텐츠 생성 자동화
 
----
-
 ## 콘텐츠 생성 자동화의 가치
 
 콘텐츠 팀이 주간 블로그 1편을 만드는 데 걸리는 시간: **8-16시간**
 
 n8n + AI로 자동화하면: **아이디어 → 발행까지 30분**
-
----
 
 ## 완성 시스템 개요
 
@@ -32,8 +28,6 @@ n8n + AI로 자동화하면: **아이디어 → 발행까지 30분**
 [소셜 미디어: 동시 발행]
 ```
 
----
-
 ## STEP 1: 키워드 리서치 자동화
 
 ```
@@ -50,8 +44,6 @@ User: |
     "suggestedTitle": "클릭률 높은 제목 3개"
   }
 ```
-
----
 
 ## STEP 2: 긴 형식 블로그 포스트 생성
 
@@ -80,8 +72,6 @@ for (const section of outline.sections) {
 const fullPost = [intro, ...sectionContents, conclusion].join('\n\n');
 ```
 
----
-
 ## STEP 3: SEO 최적화
 
 ```
@@ -109,8 +99,6 @@ User: |
   }
 ```
 
----
-
 ## STEP 4: AI 이미지 생성
 
 ```
@@ -131,8 +119,6 @@ User: |
 [HTTP Request: 이미지 다운로드]
 [Google Drive: 이미지 저장]
 ```
-
----
 
 ## STEP 5: 자동 발행
 
@@ -158,8 +144,6 @@ User: |
     }
 ```
 
----
-
 ## 콘텐츠 캘린더 연동
 
 ```
@@ -174,8 +158,6 @@ User: |
     ↓
 [Slack: 에디터에게 검토 요청]
 ```
-
----
 
 ## 품질 관리 체크리스트
 
@@ -192,11 +174,7 @@ const qualityChecks = {
 const allPassed = Object.values(qualityChecks).every(v => v);
 ```
 
----
-
 ## 실전 예제 모음
-
----
 
 ### 예제 1: 유튜브 영상 제목/설명/태그 일괄 생성 (Google Sheets 입력 → 자동 생성)
 
@@ -295,8 +273,6 @@ Google Sheets 업데이트 설정:
     F (상태): 완료
     L (생성일시): {{ $now.toISO() }}
 ```
-
----
 
 ### 예제 2: 블로그 초안 작성 자동화 (키워드 입력 → SEO 최적화 초안)
 
@@ -437,8 +413,6 @@ Notion 페이지 생성 설정:
       ]
     }
 ```
-
----
 
 ### 예제 3: 카카오톡 채널 메시지 A/B 버전 동시 생성
 
@@ -622,8 +596,6 @@ Slack 검토 요청 알림 설정:
 
     시트에서 확인: https://docs.google.com/spreadsheets/d/YOUR_SHEET_ID
 ```
-
----
 
 ## 핵심 요약
 

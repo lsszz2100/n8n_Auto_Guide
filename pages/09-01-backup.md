@@ -1,20 +1,16 @@
 ## 레슨 9.1: 백업과 복구
 
----
-
 ## 백업해야 할 것들
 
 n8n에서 잃어버리면 안 되는 데이터:
 
 | 데이터 | 위치 | 중요도 |
 |--------|------|--------|
-| 워크플로우 정의 | DB (sqlite/postgres) | ⭐⭐⭐ 매우 높음 |
-| 크리덴셜 | DB (암호화) | ⭐⭐⭐ 매우 높음 |
-| 실행 이력 | DB | ⭐⭐ 중간 |
-| 환경 설정 (.env) | 파일 시스템 | ⭐⭐⭐ 매우 높음 |
-| 커스텀 노드 | 파일 시스템 | ⭐⭐ 중간 |
-
----
+| 워크플로우 정의 | DB (sqlite/postgres) | 매우 높음 |
+| 크리덴셜 | DB (암호화) | 매우 높음 |
+| 실행 이력 | DB | 중간 |
+| 환경 설정 (.env) | 파일 시스템 | 매우 높음 |
+| 커스텀 노드 | 파일 시스템 | 중간 |
 
 ## SQLite 백업 (기본 설정)
 
@@ -63,13 +59,11 @@ crontab -e
 0 3 * * * /usr/local/bin/backup-n8n.sh >> /var/log/n8n-backup.log 2>&1
 ```
 
----
-
 ## PostgreSQL 백업 (권장)
 
 프로덕션 환경에서는 PostgreSQL 사용을 권장합니다.
 
-### pg_dump로 백업
+### `pg_dump`로 백업
 
 ```bash
 #!/bin/bash
@@ -99,8 +93,6 @@ aws s3 cp "$BACKUP_DIR/n8n-$DATE.dump" \
 echo "PostgreSQL 백업 완료"
 ```
 
----
-
 ## n8n 내부에서 자동 백업 워크플로우
 
 n8n으로 n8n 자신을 백업하는 워크플로우:
@@ -126,8 +118,6 @@ n8n으로 n8n 자신을 백업하는 워크플로우:
   True  → [Slack: ✅ 백업 완료 알림]
   False → [Slack: ❌ 백업 실패 알림]
 ```
-
----
 
 ## 워크플로우 내보내기/가져오기
 
@@ -160,8 +150,6 @@ n8n import:workflow --input=./workflows-backup/
 → JSON 파일 선택 또는 JSON 직접 붙여넣기
 ```
 
----
-
 ## Git으로 워크플로우 버전 관리
 
 ```bash
@@ -182,8 +170,6 @@ git push origin main
 
 echo "Git 백업 완료"
 ```
-
----
 
 ## 복구 절차
 
@@ -226,8 +212,6 @@ PGPASSWORD="$DB_PASSWORD" pg_restore \
   n8n-20260401.dump
 ```
 
----
-
 ## 백업 전략 요약
 
 | 빈도 | 방법 | 보관 기간 |
@@ -236,8 +220,6 @@ PGPASSWORD="$DB_PASSWORD" pg_restore \
 | 매주 | 전체 시스템 백업 | 3개월 |
 | 변경 시 | 워크플로우 Git 커밋 | 영구 |
 | 분기별 | 외부 스토리지 아카이브 | 1년 |
-
----
 
 ## 실전 예제 모음
 
@@ -336,8 +318,6 @@ n8n API를 사용해 모든 워크플로우의 전체 정의를 JSON으로 내�
     저장 위치: Google Drive / n8n-backups / {{ $now.format('YYYY-MM') }}
     파일명: {{ $json.fileName }}
 ```
-
----
 
 ### 예제 2: 크리덴셜 목록 주기적 감사 + 미사용 크리덴셜 알림
 
@@ -450,8 +430,6 @@ n8n API로 전체 크리덴셜 목록과 워크플로우 목록을 조회하여,
         보안을 위해 불필요한 크리덴셜은 삭제를 검토해주세요.
         {{ $vars.N8N_BASE_URL }}/credentials
 ```
-
----
 
 ### 예제 3: 워크플로우 버전 관리 (변경 시 자동 GitHub 커밋)
 
@@ -580,8 +558,6 @@ n8n API로 전체 크리덴셜 목록과 워크플로우 목록을 조회하여,
     브랜치: main
     커밋 시각: {{ $now.format('YYYY-MM-DD HH:mm') }}
 ```
-
----
 
 ## 핵심 요약
 

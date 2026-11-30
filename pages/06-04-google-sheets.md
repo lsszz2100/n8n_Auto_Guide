@@ -1,7 +1,5 @@
 ## 레슨 6.4: Google Sheets 자동화
 
----
-
 ## Google Sheets가 강력한 이유
 
 Google Sheets는 n8n과 함께 사용할 때 강력한 데이터 허브가 됩니다:
@@ -9,8 +7,6 @@ Google Sheets는 n8n과 함께 사용할 때 강력한 데이터 허브가 됩�
 - 팀이 함께 실시간으로 볼 수 있음
 - API 연동이 쉬움
 - 피벗 테이블, 차트 자동 업데이트 가능
-
----
 
 ## Google Sheets 연동 설정
 
@@ -59,8 +55,6 @@ URL: https://docs.google.com/spreadsheets/d/1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74O
 ID:  1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgVE2upms
 ```
 
----
-
 ## Google Sheets Trigger: 시트 변경 자동 감지
 
 n8n의 Google Sheets Trigger 노드를 사용하면 시트 변경 시 자동으로 워크플로우를 실행할 수 있습니다.
@@ -86,8 +80,6 @@ n8n의 Google Sheets Trigger 노드를 사용하면 시트 변경 시 자동으�
 ```
 
 > Trigger 노드는 폴링 방식으로 작동합니다. 실시간이 아닌 설정한 주기(최소 1분)마다 변경을 확인합니다. 더 빠른 반응이 필요하면 Google Apps Script + Webhook 방식을 사용하세요 (아래 고급 기법 참고).
-
----
 
 ## 주요 작업 유형
 
@@ -198,8 +190,6 @@ Options:
   Range: A2:Z1000   ← 헤더(1행)는 유지하고 데이터만 삭제
 ```
 
----
-
 ## 프로젝트 1: 폼 응답 → Sheets 자동 저장
 
 Google Forms나 Typeform 제출 내용을 Sheets에 자동 기록:
@@ -235,8 +225,6 @@ Google Forms나 Typeform 제출 내용을 Sheets에 자동 기록:
   Body: {{ $json.이름 }}님, 문의가 접수되었습니다.
 ```
 
----
-
 ## 프로젝트 2: Sheets 데이터 → 이메일 일괄 발송
 
 Sheets에 있는 이메일 목록으로 개인화된 이메일 발송:
@@ -268,8 +256,6 @@ Sheets에 있는 이메일 목록으로 개인화된 이메일 발송:
     last_sent:    {{ $now.toISO() }}
     send_count:   {{ ($json.send_count ?? 0) + 1 }}
 ```
-
----
 
 ## 프로젝트 3: 자동 대시보드 업데이트
 
@@ -303,8 +289,6 @@ Sheets에 있는 이메일 목록으로 개인화된 이메일 발송:
     대기건수:   {{ $json.pending }}
     처리율:     {{ $json.rate }}
 ```
-
----
 
 ## 고급 기법: Apps Script로 실시간 변경 감지
 
@@ -352,8 +336,6 @@ n8n에서 수신:
   case "재고없음": → [구매팀 이메일 발송]
 ```
 
----
-
 ## 에러 처리
 
 ### 행을 찾지 못한 경우
@@ -393,8 +375,6 @@ Google Sheets API는 분당 요청 수 제한이 있습니다:
 [Slack: 관리자 알림]
   text: "Google Sheets 연동 오류: {{ $json.error.message }}"
 ```
-
----
 
 ## Sheets 노드 활용 팁
 
@@ -438,8 +418,6 @@ Options:
 {{ $json.count ?? 0 }}
 {{ $json.active ?? false }}
 ```
-
----
 
 ## 핵심 요약
 

@@ -1,7 +1,5 @@
 ## 레슨 7.2: Anthropic Claude 연동하기
 
----
-
 ## Claude가 특별한 이유
 
 Anthropic의 Claude는 GPT와 함께 2026년 가장 많이 사용되는 AI 모델입니다.
@@ -13,8 +11,6 @@ Anthropic의 Claude는 GPT와 함께 2026년 가장 많이 사용되는 AI 모�
 - **코드 작성**: 코딩 작업에서 탁월한 성능
 - **한국어 지원**: 한국어 이해 및 생성 품질 우수
 
----
-
 ## 2026년 Claude 모델 라인업
 
 | 모델 | 컨텍스트 | 비용 (Input/Output) | 특징 |
@@ -22,8 +18,6 @@ Anthropic의 Claude는 GPT와 함께 2026년 가장 많이 사용되는 AI 모�
 | claude-opus-4 | 200K | $15/$75 per 1M | 최고 성능 |
 | claude-sonnet-4 | 200K | $3/$15 per 1M | 균형 잡힌 성능/비용 |
 | claude-haiku-4 | 200K | $0.8/$4 per 1M | 빠르고 저렴 |
-
----
 
 ## API 키 발급
 
@@ -35,8 +29,6 @@ Anthropic의 Claude는 GPT와 함께 2026년 가장 많이 사용되는 AI 모�
 ### n8n 크리덴셜 설정
 
 Credentials → Anthropic → API Key 입력
-
----
 
 ## n8n에서 Claude 노드 사용
 
@@ -54,8 +46,6 @@ n8n 1.x 이상에서 Anthropic 노드가 네이티브 지원됩니다:
   Max Tokens: 1000
   Temperature: 0.3
 ```
-
----
 
 ## HTTP Request로 Claude API 직접 호출
 
@@ -84,8 +74,6 @@ n8n 1.x 이상에서 Anthropic 노드가 네이티브 지원됩니다:
     }
 ```
 
----
-
 ## 멀티턴 대화 구성
 
 Claude와 대화 형식으로 소통할 때:
@@ -110,8 +98,6 @@ return [{
 // HTTP Request로 Claude 호출 후
 // 응답을 history에 추가하여 다음 대화에 사용
 ```
-
----
 
 ## Claude의 고급 기능
 
@@ -163,8 +149,6 @@ return [{
 }
 ```
 
----
-
 ## GPT vs Claude 선택 가이드
 
 | 작업 유형 | 추천 모델 | 이유 |
@@ -175,8 +159,6 @@ return [{
 | 코드 작성 | Claude Sonnet | 코딩 성능 우수 |
 | 창의적 콘텐츠 | GPT-4o / Claude Sonnet | 비슷한 수준 |
 | 비용 절감 우선 | Claude Haiku | 가장 저렴 |
-
----
 
 ## Claude Tool Use (도구 사용)
 
@@ -267,8 +249,6 @@ return [{ json: { reply: textContent?.text ?? '' } }];
 }
 ```
 
----
-
 ## 비용 최적화
 
 ### Prompt Caching 활용
@@ -322,8 +302,6 @@ if (taskType === 'classification' || contentLength < 500) {
 return [{ json: { ...($json), model } }];
 ```
 
----
-
 ## 에러 처리
 
 Claude API 응답 상태 코드별 대응:
@@ -363,11 +341,7 @@ return [$input.item];
   False: → [Error 처리]
 ```
 
----
-
 ## 실전 예제 모음
-
----
 
 ### 예제 1: 긴 PDF 계약서 자동 분석 리포트 생성
 
@@ -473,8 +447,6 @@ Notion 페이지 생성 노드:
     [paragraph: {{ $json.recommendation }}]
 ```
 
----
-
 ### 예제 2: 고객 리뷰 대량 감정 분석 + 인사이트 도출
 
 수백 개의 고객 리뷰를 Claude Haiku로 빠르고 저렴하게 감정 분류하고, 분류된 결과를 Claude Sonnet으로 종합 분석하여 제품 개선 인사이트를 도출합니다.
@@ -569,8 +541,6 @@ HTTP Request 노드 - Claude Sonnet 종합 인사이트:
   }]
 }
 ```
-
----
 
 ### 예제 3: 코드 리뷰 자동화 (GitHub PR → Claude 분석 → 리뷰 코멘트)
 
@@ -725,8 +695,6 @@ GitHub PR 코멘트 게시 노드:
       "event": "{{ $json.overallAssessment === 'CHANGES_REQUESTED' ? 'REQUEST_CHANGES' : 'COMMENT' }}"
     }
 ```
-
----
 
 ## 핵심 요약
 

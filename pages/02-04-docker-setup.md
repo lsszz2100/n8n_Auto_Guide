@@ -1,7 +1,5 @@
 ## 레슨 2.4: Docker로 셀프 호스팅 설치
 
----
-
 ## Docker란?
 
 Docker는 애플리케이션을 컨테이너라는 격리된 환경에서 실행하는 기술입니다.
@@ -11,8 +9,6 @@ n8n을 Docker로 설치하면:
 - 한 줄 명령으로 시작/중지
 - 다른 서버로 쉽게 이전
 - 업데이트가 간편
-
----
 
 ## 사전 준비
 
@@ -43,8 +39,6 @@ docker --version
 # Docker version 26.x.x 이상이 출력되면 성공
 ```
 
----
-
 ## 방법 1: 단순 Docker 실행 (로컬 테스트용)
 
 가장 빠르게 n8n을 실행하는 방법입니다:
@@ -63,8 +57,6 @@ docker run -it --rm \
 - `--rm`: 컨테이너 종료 시 자동 삭제 (데이터는 볼륨에 보존)
 
 실행 후 브라우저에서 `http://localhost:5678` 접속
-
----
 
 ## 방법 2: Docker Compose (운영 환경 권장)
 
@@ -116,8 +108,6 @@ docker-compose down
 docker-compose restart n8n
 ```
 
----
-
 ## 방법 3: PostgreSQL과 함께 사용 (고급, 안정적인 운영)
 
 기본 SQLite 대신 PostgreSQL을 사용하면 더 안정적이고 성능이 좋습니다.
@@ -163,8 +153,6 @@ volumes:
   n8n_data:
 ```
 
----
-
 ## HTTPS 설정 (도메인이 있는 경우)
 
 외부에서 접근하거나 Webhook을 사용하려면 HTTPS가 필요합니다.
@@ -189,8 +177,6 @@ volumes:
 2. n8n 서비스에 대한 Proxy Host 추가
 3. Let's Encrypt SSL 인증서 자동 발급
 
----
-
 ## n8n 업데이트
 
 ```bash
@@ -200,8 +186,6 @@ docker-compose pull n8n
 # 재시작 (데이터 보존)
 docker-compose up -d --force-recreate n8n
 ```
-
----
 
 ## 데이터 백업
 
@@ -213,11 +197,10 @@ docker run --rm \
   alpine tar czf /backup/n8n_backup_$(date +%Y%m%d).tar.gz -C /source .
 ```
 
----
-
 ## 문제 해결
 
 ### 포트 5678이 이미 사용 중일 때
+
 ```bash
 # 사용 중인 프로세스 확인
 lsof -i :5678
@@ -228,18 +211,18 @@ ports:
 ```
 
 ### 컨테이너가 계속 재시작될 때
+
 ```bash
 # 로그 확인
 docker logs n8n --tail 50
 ```
 
 ### 권한 오류가 날 때
+
 ```bash
 # 볼륨 권한 수정
 sudo chown -R 1000:1000 ~/.n8n
 ```
-
----
 
 ## 핵심 요약
 

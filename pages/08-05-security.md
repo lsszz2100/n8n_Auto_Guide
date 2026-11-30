@@ -1,7 +1,5 @@
 ## 레슨 8.5: 보안 강화
 
----
-
 ## n8n 보안의 중요성
 
 n8n은 이메일, 데이터베이스, API, 파일 시스템 등 민감한 시스템에 접근합니다. 잘못된 보안 설정은 기업 데이터 유출, 무단 자동화 실행으로 이어질 수 있습니다.
@@ -12,8 +10,6 @@ n8n은 이메일, 데이터베이스, API, 파일 시스템 등 민감한 시스
 - 과도한 접근 권한
 - 주입 공격 (Injection)
 - 데이터 평문 전송
-
----
 
 ## 1. 인증 및 접근 제어
 
@@ -54,8 +50,6 @@ ufw allow from 10.0.0.0/8 to any port 5678  # 사내 네트워크만
 ufw allow from 203.0.113.0 to any port 5678  # 특정 IP만
 ufw deny 5678  # 나머지 모두 차단
 ```
-
----
 
 ## 2. 웹훅 보안
 
@@ -99,8 +93,6 @@ return $input.all();
   False → [HTTP Response: 401 Unauthorized]
 ```
 
----
-
 ## 3. 크리덴셜 보안
 
 ### 안전한 크리덴셜 관리
@@ -134,8 +126,6 @@ WEBHOOK_SECRET=random-32-char-string
 echo ".env" >> .gitignore
 echo "*.env" >> .gitignore
 ```
-
----
 
 ## 4. 데이터 보안
 
@@ -171,8 +161,6 @@ const processedData = {
   // name, phone 등 불필요한 PII 제외
 };
 ```
-
----
 
 ## 5. 네트워크 보안
 
@@ -224,8 +212,6 @@ server {
 }
 ```
 
----
-
 ## 6. 코드 노드 보안
 
 ```javascript
@@ -245,8 +231,6 @@ const query = `SELECT * FROM users WHERE name = '${$json.name}'`;
 const query = 'SELECT * FROM users WHERE name = $1';
 const params = [$json.name];
 ```
-
----
 
 ## 7. 감사 로그 (Audit Log)
 
@@ -277,32 +261,32 @@ const auditLog = {
 await $node["DB: 감사 로그 저장"].execute([{ json: auditLog }]);
 ```
 
----
-
 ## 보안 체크리스트
 
 ### 기본 보안
+
 - [ ] 강력한 비밀번호 + MFA 설정
 - [ ] HTTPS 적용
 - [ ] 불필요한 포트 방화벽 차단
 - [ ] 정기적 비밀번호/API 키 교체
 
 ### 크리덴셜 보안
+
 - [ ] 모든 API 키는 n8n Credentials에만 저장
 - [ ] 코드에 하드코딩된 비밀 없음
 - [ ] .env 파일 .gitignore에 추가
 
 ### 웹훅 보안
+
 - [ ] 모든 공개 웹훅에 서명 검증 또는 API 키 검증
 - [ ] Rate limiting 적용
 - [ ] 입력 데이터 검증
 
 ### 데이터 보안
+
 - [ ] 개인정보 최소 수집
 - [ ] 민감 데이터 마스킹
 - [ ] 불필요한 실행 이력 정기 삭제
-
----
 
 ## 핵심 요약
 

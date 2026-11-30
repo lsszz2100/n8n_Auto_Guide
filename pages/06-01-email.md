@@ -1,7 +1,5 @@
 ## 레슨 6.1: Gmail 이메일 자동화
 
----
-
 ## 프로젝트 개요
 
 **목표**: 고객 문의 이메일을 자동으로 분류하고 처리하는 시스템
@@ -13,8 +11,6 @@
                           → [스팸] → [라벨링 후 무시]
 ```
 
----
-
 ## 사전 준비
 
 ### Google OAuth 크리덴셜 설정
@@ -24,8 +20,6 @@
 3. OAuth 2.0 클라이언트 ID 생성
 4. n8n → Credentials → Google OAuth2 API 추가
 5. Client ID, Client Secret 입력 후 Google 로그인
-
----
 
 ## STEP 1: Gmail Trigger 설정
 
@@ -41,8 +35,6 @@
 ```
 
 **Production 팁**: Polling 대신 Google Pub/Sub Webhook으로 전환하면 실시간 + 실행 횟수 절약
-
----
 
 ## STEP 2: 이메일 데이터 추출
 
@@ -81,8 +73,6 @@ return [{
 }];
 ```
 
----
-
 ## STEP 3: Switch 분기 처리
 
 ```
@@ -92,8 +82,6 @@ Switch 노드:
   Case 2: "spam" → 스팸 처리 경로
   Default: 일반 처리 경로
 ```
-
----
 
 ## STEP 4: VIP 경로 처리
 
@@ -108,8 +96,6 @@ Switch 노드:
     ↓
 [Google Sheets: VIP 문의 로그 기록]
 ```
-
----
 
 ## STEP 5: 일반 이메일 자동 답장
 
@@ -129,8 +115,6 @@ Switch 노드:
     고객지원팀
 ```
 
----
-
 ## STEP 6: 스팸 처리
 
 ```
@@ -141,8 +125,6 @@ Switch 노드:
 (종료 - 추가 처리 없음)
 ```
 
----
-
 ## 전체 워크플로우 완성 확인
 
 테스트용 이메일 발송 후 확인:
@@ -150,8 +132,6 @@ Switch 노드:
 - [ ] 일반 이메일 → 자동 답장 수신
 - [ ] 스팸 키워드 이메일 → 라벨 적용 확인
 - [ ] Google Sheets 로그 기록 확인
-
----
 
 ## 심화: 첨부파일 자동 처리
 
@@ -166,8 +146,6 @@ Switch 노드:
   │           [Slack: "첨부파일 저장됨" 알림]
   └── False → 기존 처리 흐름
 ```
-
----
 
 ## 프로젝트 2: 주간 이메일 보고서 자동 생성
 
@@ -265,8 +243,6 @@ return [{
     {{ $json.topSenders }}
 ```
 
----
-
 ## 프로젝트 3: 이메일 기반 업무 할당 시스템
 
 **목표**: 특정 키워드가 포함된 이메일을 받으면 Notion 태스크 자동 생성 + 담당자 Slack DM 발송
@@ -334,8 +310,6 @@ return [{
     발신자: {{ $json.senderEmail }}
 ```
 
----
-
 ## 트러블슈팅
 
 ### Gmail Trigger가 실행되지 않을 때
@@ -375,8 +349,6 @@ const senderEmail = email.from?.value?.[0]?.address
 const subject = email.subject || '(제목 없음)';
 const body = email.text || email.snippet || '';
 ```
-
----
 
 ## 핵심 요약
 

@@ -1,7 +1,5 @@
 ## 레슨 7.1: OpenAI GPT 연동하기
 
----
-
 ## OpenAI API 개요
 
 OpenAI는 GPT 시리즈를 API로 제공합니다. n8n은 OpenAI와 네이티브 통합을 지원합니다.
@@ -14,8 +12,6 @@ OpenAI는 GPT 시리즈를 API로 제공합니다. n8n은 OpenAI와 네이티브
 | gpt-4o-mini | 매우 저렴 | $0.15/$0.6 per 1M tokens | 분류, 단순 추출 |
 | o3 | 최고 추론 능력 | $10/$40 per 1M tokens | 복잡한 분석 |
 | o4-mini | 추론 + 저렴 | $1.1/$4.4 per 1M tokens | 코드, 수학 |
-
----
 
 ## API 키 발급
 
@@ -33,8 +29,6 @@ Settings → Credentials → Add Credential
 
 한 번 저장하면 모든 워크플로우에서 재사용 가능합니다.
 
----
-
 ## Basic LLM Chain 노드 사용
 
 가장 기본적인 OpenAI 호출:
@@ -51,8 +45,6 @@ Settings → Credentials → Add Credential
   Temperature: 0.7
   Max Tokens: 500
 ```
-
----
 
 ## 실전 예제 1: 이메일 자동 분류 시스템
 
@@ -83,8 +75,6 @@ Slack 알림 메시지 예시:
 보낸 사람: {{ $('Gmail Trigger').item.json.from }}
 요약: {{ $json.summary }}
 ```
-
----
 
 ## 실전 예제 2: AI 콘텐츠 생성 파이프라인
 
@@ -117,8 +107,6 @@ Slack 알림 메시지 예시:
   Status: "초안"
 ```
 
----
-
 ## 실전 예제 3: 고객 리뷰 감성 분석 및 대응
 
 고객 리뷰를 분석하고 부정 리뷰에 자동으로 대응 초안을 생성합니다.
@@ -149,8 +137,6 @@ Slack 알림 메시지 예시:
     [Google Sheets: 긍정 리뷰 기록]
 ```
 
----
-
 ## 이미지 분석 (GPT-4o Vision)
 
 이미지를 첨부하면 분석할 수 있습니다:
@@ -180,8 +166,6 @@ Slack 알림 메시지 예시:
 ```
 
 실전 활용: 고객이 보낸 불량품 사진 자동 분석, 인보이스 이미지에서 금액 추출
-
----
 
 ## Function Calling (도구 호출)
 
@@ -236,8 +220,6 @@ AI가 특정 함수를 호출하도록 지시합니다. n8n과 결합하면 AI�
 ```
 
 AI의 응답에서 `tool_calls`를 파싱한 후 해당 함수에 맞는 노드로 분기합니다.
-
----
 
 ## 비용 최적화 전략
 
@@ -297,8 +279,6 @@ return [{ json: { cacheKey, emailContent: $json.emailContent } }];
 콘텐츠 생성:   Max Tokens 1,000~2,000
 ```
 
----
-
 ## 사용량 모니터링
 
 일일 비용이 임계값을 초과하면 자동으로 알림을 받는 워크플로우:
@@ -321,8 +301,6 @@ return [{ json: { cacheKey, emailContent: $json.emailContent } }];
   True → [Slack: #billing 채널에 비용 경고 알림]
 ```
 
----
-
 ## Temperature 설정 가이드
 
 | Temperature | 특성 | 추천 용도 |
@@ -331,8 +309,6 @@ return [{ json: { cacheKey, emailContent: $json.emailContent } }];
 | 0.3~0.5 | 약간의 변형 허용 | 요약, 번역, 답변 생성 |
 | 0.7~0.9 | 창의적 | 콘텐츠 생성, 카피라이팅 |
 | 1.0+ | 매우 창의적, 예측 어려움 | 브레인스토밍, 아이디어 |
-
----
 
 ## 핵심 요약
 

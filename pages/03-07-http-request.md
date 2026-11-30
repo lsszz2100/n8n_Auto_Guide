@@ -1,7 +1,5 @@
 ## 레슨 3.7: HTTP Request 노드로 API 호출
 
----
-
 ## HTTP Request 노드란?
 
 HTTP Request 노드는 n8n에서 가장 강력하고 다재다능한 노드 중 하나입니다.
@@ -9,11 +7,10 @@ HTTP Request 노드는 n8n에서 가장 강력하고 다재다능한 노드 중 
 전용 노드가 없는 모든 API를 이 노드로 호출할 수 있습니다.
 즉, 세상의 모든 API를 n8n에서 사용 가능하게 만드는 만능 도구입니다.
 
----
-
 ## 기본 설정
 
 ### Method (메서드)
+
 | 메서드 | 사용 목적 |
 |--------|-----------|
 | GET | 데이터 조회 |
@@ -23,6 +20,7 @@ HTTP Request 노드는 n8n에서 가장 강력하고 다재다능한 노드 중 
 | DELETE | 삭제 |
 
 ### URL
+
 요청을 보낼 엔드포인트 주소입니다.
 
 ```
@@ -34,8 +32,6 @@ https://api.openweathermap.org/data/2.5/weather
 ```
 https://api.example.com/users/{{ $json.userId }}
 ```
-
----
 
 ## 인증 방법
 
@@ -57,11 +53,10 @@ https://api.example.com/data?api_key=YOUR_KEY
 ```
 
 ### n8n Credentials 사용 (권장)
+
 1. 별도 크리덴셜 노드에 API 키 저장
 2. HTTP Request 노드에서 해당 크리덴셜 선택
 3. API 키가 소스코드에 노출되지 않아 안전
-
----
 
 ## 요청 본문 (Body)
 
@@ -85,8 +80,6 @@ POST/PUT/PATCH 요청 시 전송할 데이터를 설정합니다.
 
 직접 텍스트나 XML을 전송할 때 사용합니다.
 
----
-
 ## 헤더 설정
 
 ```
@@ -95,8 +88,6 @@ Accept: application/json
 User-Agent: n8n/1.0
 Authorization: Bearer {{ $json.token }}
 ```
-
----
 
 ## 쿼리 파라미터
 
@@ -111,8 +102,6 @@ URL: https://api.weather.com/v1/current
 
 → https://api.weather.com/v1/current?city=Seoul&units=metric&lang=ko
 ```
-
----
 
 ## 실전 예시 1: 날씨 API 호출
 
@@ -144,8 +133,6 @@ Query Parameters:
 }
 ```
 
----
-
 ## 실전 예시 2: Slack 메시지 발송 (API 직접 호출)
 
 ```
@@ -161,8 +148,6 @@ Body (JSON):
 }
 ```
 
----
-
 ## 실전 예시 3: 카카오 메시지 API 호출
 
 ```
@@ -174,8 +159,6 @@ Headers:
 Body (Form Data):
   template_object: {"object_type": "text", "text": "{{ $json.message }}", "link": {}}
 ```
-
----
 
 ## 응답 처리
 
@@ -212,8 +195,6 @@ if ($json.statusCode === 200) {
 }
 ```
 
----
-
 ## Pagination (페이지네이션)
 
 대량 데이터를 여러 페이지로 나누어 제공하는 API 처리:
@@ -233,8 +214,6 @@ URL: https://api.example.com/items?cursor={{ $json.nextCursor }}
 n8n의 HTTP Request 노드에는 자동 Pagination 기능이 있습니다:
 - Options → Pagination
 
----
-
 ## Rate Limiting 처리
 
 API 호출 횟수 제한이 있을 때:
@@ -248,8 +227,6 @@ API 호출 횟수 제한이 있을 때:
 [Split In Batches: 10개씩] → [HTTP Request] → [Wait: 1초]
 ```
 
----
-
 ## 자주 쓰는 무료 API 목록
 
 | API | 설명 | URL |
@@ -261,11 +238,10 @@ API 호출 횟수 제한이 있을 때:
 | NewsAPI | 뉴스 기사 | newsapi.org |
 | PokeAPI | 포켓몬 데이터 | pokeapi.co |
 
----
-
 ## 디버깅 팁
 
 ### 테스트 방법
+
 1. n8n 워크플로우에서 해당 노드만 실행
 2. Postman이나 curl로 먼저 테스트
 3. 응답 데이터를 확인하고 표현식 작성
@@ -279,8 +255,6 @@ API 호출 횟수 제한이 있을 때:
 | 404 Not Found | URL 잘못됨 | 엔드포인트 확인 |
 | 429 Too Many Requests | Rate Limit | Wait 노드 추가 |
 | 500 Internal Server Error | 서버 오류 | 요청 형식 확인 |
-
----
 
 ## 핵심 요약
 
