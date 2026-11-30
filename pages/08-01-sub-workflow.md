@@ -59,7 +59,7 @@ n8n에서 서브 워크플로우는 **Execute Workflow** 노드로 호출합니�
 여러 워크플로우에서 사용하는 공통 이메일 발송 서브 워크플로우:
 
 ```
-워크플로우 이름: "📧 이메일 발송 모듈"
+워크플로우 이름: "이메일 발송 모듈"
 
 [Execute Workflow Trigger]
   수신 데이터:
@@ -88,7 +88,7 @@ n8n에서 서브 워크플로우는 **Execute Workflow** 노드로 호출합니�
 [주문 완료 이벤트]
     ↓
 [Execute Workflow]
-  워크플로우: "📧 이메일 발송 모듈"
+  워크플로우: "이메일 발송 모듈"
   Input: {
     "to": "{{ $json.customerEmail }}",
     "subject": "주문이 완료되었습니다!",
@@ -125,14 +125,14 @@ n8n에서 서브 워크플로우는 **Execute Workflow** 노드로 호출합니�
 ### 공통 유틸리티 모듈 예시
 
 ```
-📁 워크플로우 모듈 라이브러리
+워크플로우 모듈 라이브러리
 │
-├── 📧 이메일 발송 모듈
-├── 💬 Slack 알림 모듈
-├── 📊 Google Sheets 저장 모듈
-├── 🔔 긴급 알림 모듈 (전화/SMS)
-├── 📝 로그 기록 모듈
-└── ✅ 데이터 검증 모듈
+├── 이메일 발송 모듈
+├── Slack 알림 모듈
+├── Google Sheets 저장 모듈
+├── 긴급 알림 모듈 (전화/SMS)
+├── 로그 기록 모듈
+└── 데이터 검증 모듈
 ```
 
 ## 데이터 전달 방법
@@ -234,10 +234,10 @@ if (depth >= 5) {
   const { workflowName, errorMessage, severity, context } = $json;
 
   const icons = {
-    low: "ℹ️",
-    medium: "⚠️",
-    high: "🔴",
-    critical: "🚨"
+    low: "[안내]",
+    medium: "[주의]",
+    high: "[높음]",
+    critical: "[긴급]"
   };
 
   const slackChannel = severity === "critical"
@@ -246,7 +246,7 @@ if (depth >= 5) {
 
   return [{
     json: {
-      icon: icons[severity] || "⚠️",
+      icon: icons[severity] || "[주의]",
       channel: slackChannel,
       workflowName,
       errorMessage,

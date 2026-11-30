@@ -17,7 +17,7 @@
 에러 발생 시 워크플로우 즉시 중단.
 
 ```
-[API 호출] → ❌ 에러 → 워크플로우 중단
+[API 호출] → 에러 → 워크플로우 중단
 ```
 
 단순한 워크플로우에서 에러가 발생했을 때 이후 처리를 막아야 하는 경우 적합.
@@ -29,7 +29,7 @@
 노드 설정 → Settings → On Error: Continue
 
 ```
-[API 호출] → ❌ 에러 → 다음 노드 계속 실행 (에러 데이터 전달)
+[API 호출] → 에러 → 다음 노드 계속 실행 (에러 데이터 전달)
 ```
 
 주의: 에러 데이터를 받은 다음 노드에서 오류 여부를 확인해야 함.
@@ -67,7 +67,7 @@ const time = $now.toFormat('yyyy-MM-dd HH:mm:ss');
 
 return [{
   json: {
-    message: `🚨 워크플로우 오류 발생!\n\n워크플로우: ${workflow}\n실행 ID: ${executionId}\n시간: ${time}\n오류: ${error}`
+    message: `워크플로우 오류 발생!\n\n워크플로우: ${workflow}\n실행 ID: ${executionId}\n시간: ${time}\n오류: ${error}`
   }
 }];
 ```
@@ -156,18 +156,18 @@ const statusCode = $json.error?.statusCode || 0;
 
 좋은 에러 알림:
 ```
-🚨 [주문 처리 워크플로우] 오류 발생
+- [주문 처리 워크플로우] 오류 발생
 
-📋 상세 정보:
+상세 정보:
 - 시간: 2026-04-01 15:30:00
 - 실행 ID: exec_12345
 - 실패 노드: "결제 API 호출"
 - 오류 메시지: "Request timeout after 30s"
 - 영향: 주문 5건 처리 대기 중
 
-🔗 실행 기록: https://n8n.company.com/workflow/runs/exec_12345
+실행 기록: https://n8n.company.com/workflow/runs/exec_12345
 
-⚡ 조치 필요: 결제 API 서버 상태 확인
+조치 필요: 결제 API 서버 상태 확인
 ```
 
 좋은 알림은 즉시 상황을 파악하고 조치할 수 있게 해줍니다.

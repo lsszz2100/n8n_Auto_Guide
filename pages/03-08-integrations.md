@@ -214,7 +214,7 @@ return [{
 
 ```
 버그 긴급 알림 메시지:
-🚨 *새 버그 이슈 등록됨!*
+- *새 버그 이슈 등록됨!*
 
 제목: {{ $json.issue.title }}
 등록자: {{ $json.issue.user.login }}

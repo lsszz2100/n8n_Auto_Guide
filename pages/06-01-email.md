@@ -89,7 +89,7 @@ Switch 노드:
 [Gmail: 라벨 추가 "VIP-긴급"]
     ↓
 [Slack: #sales-vip 채널 알림]
-  메시지: "🚨 VIP 이메일 도착!
+  메시지: "VIP 이메일 도착!
   발신: {{ $json.senderEmail }}
   제목: {{ $json.subject }}
   즉시 확인 필요!"
@@ -233,7 +233,7 @@ return [{
 설정:
   Channel: #team-report
   Message:
-    📊 *주간 이메일 보고서*
+    *주간 이메일 보고서*
     기간: 지난 7일
 
     - 총 수신: {{ $json.total }}건

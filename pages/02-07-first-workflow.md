@@ -41,7 +41,7 @@
 Manual Trigger는 버튼을 클릭하면 워크플로우를 시작하는 트리거입니다. 테스트와 학습에 매우 유용합니다.
 
 ```
-[⚡ Manual Trigger]
+[Manual Trigger]
 ```
 
 ### STEP 3: Edit Fields(Set) 노드 추가
@@ -67,7 +67,7 @@ Mode: Manual Mapping 선택
 설정 완료 후 패널 닫기.
 
 ```
-[⚡ Manual Trigger] → [✏️ Edit Fields]
+[Manual Trigger] → [Edit Fields]
 ```
 
 ### STEP 4: Code 노드 추가
@@ -102,7 +102,7 @@ return [{
 ```
 
 ```
-[⚡ Manual Trigger] → [✏️ Edit Fields] → [💛 Code]
+[Manual Trigger] → [Edit Fields] → [Code]
 ```
 
 ### STEP 5: 워크플로우 실행하기

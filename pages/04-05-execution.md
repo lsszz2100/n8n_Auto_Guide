@@ -92,7 +92,7 @@ n8n으로 n8n 자체를 모니터링하는 패턴:
 ```
 [Error Trigger] → [Slack: 실패 알림 발송]
 설정:
-  메시지: "⚠️ 워크플로우 실패!\n
+  메시지: "워크플로우 실패!\n
            워크플로우: {{ $json.workflow.name }}\n
            시간: {{ $now.toFormat('yyyy-MM-dd HH:mm') }}\n
            에러: {{ $json.execution.error.message }}"
@@ -183,7 +183,7 @@ return [{
 설정:
   Channel: #ops-alerts
   Message:
-    🚨 *워크플로우 반복 실패 - 즉시 확인 필요*
+    - *워크플로우 반복 실패 - 즉시 확인 필요*
 
     워크플로우 ID: {{ $json.workflowId }}
     에러: {{ $json.errorMsg }}

@@ -643,7 +643,7 @@ try {
 }
 
 // GitHub PR 코멘트 마크다운 생성
-const severityEmoji = { critical: '🚨', major: '⚠️', minor: '💡', suggestion: '✨' };
+const severityEmoji = { critical: '[긴급]', major: '[주의]', minor: '[참고]', suggestion: '[제안]' };
 
 const issueLines = review.issues.map(issue =>
   `${severityEmoji[issue.severity] ?? '•'} **[${issue.severity.toUpperCase()}]** \`${issue.file}\`\n  ${issue.description}\n  > 개선: ${issue.suggestion}`
@@ -656,14 +656,14 @@ const largeFileWarning = largeFiles.length > 0
   : '';
 
 const commentBody = [
-  `## 🤖 Claude Code Review`,
+  `## Claude Code Review`,
   ``,
   `**전체 평가:** ${review.overall_assessment}`,
   ``,
   `### 요약`,
   review.summary,
   ``,
-  review.issues.length > 0 ? `### 발견된 이슈 (${review.issues.length}건)\n\n${issueLines}` : '### 발견된 이슈\n이슈 없음 ✅',
+  review.issues.length > 0 ? `### 발견된 이슈 (${review.issues.length}건)\n\n${issueLines}` : '### 발견된 이슈\n이슈 없음',
   ``,
   review.positives.length > 0 ? `### 잘 된 점\n${positivesLines}` : '',
   largeFileWarning

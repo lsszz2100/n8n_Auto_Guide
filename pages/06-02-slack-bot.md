@@ -79,7 +79,7 @@ return [{
         type: "header",
         text: {
           type: "plain_text",
-          text: `📊 ${$now.toFormat('M월 d일')} 업무 현황`
+          text: `${$now.toFormat('M월 d일')} 업무 현황`
         }
       },
       {
@@ -99,8 +99,8 @@ return [{
         text: {
           type: "mrkdwn",
           text: data.pending > 10
-            ? "⚠️ 처리 대기 건수가 많습니다. 즉시 확인이 필요합니다."
-            : "✅ 모든 처리가 정상 범위입니다."
+            ? "처리 대기 건수가 많습니다. 즉시 확인이 필요합니다."
+            : "모든 처리가 정상 범위입니다."
         }
       }
     ]
@@ -132,7 +132,7 @@ return [{
       type: "section",
       text: {
         type: "mrkdwn",
-        text: `🛒 *새 주문이 들어왔습니다!*\n\n고객: ${$json.customerName}\n상품: ${$json.productName}\n금액: ${$json.amount.toLocaleString()}원`
+        text: `*새 주문이 들어왔습니다!*\n\n고객: ${$json.customerName}\n상품: ${$json.productName}\n금액: ${$json.amount.toLocaleString()}원`
       }
     },
     {
@@ -159,7 +159,7 @@ return [{
     ↓
 [Slack: #standup 채널에 스레드 생성]
   메시지:
-  "🌅 *오늘의 스탠드업 시간입니다!*
+  "*오늘의 스탠드업 시간입니다!*
   각자 다음 항목을 답변해 주세요:
   1. 어제 완료한 일
   2. 오늘 할 일

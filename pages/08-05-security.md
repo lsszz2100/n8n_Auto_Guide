@@ -98,12 +98,12 @@ return $input.all();
 ### 안전한 크리덴셜 관리
 
 ```
-✅ 올바른 방법:
+올바른 방법:
 - n8n Credentials에 저장 (암호화됨)
 - n8n Variables에 환경변수로 저장
 - 워크플로우 내에서 {{ $credentials.xxx }}로 참조
 
-❌ 잘못된 방법:
+잘못된 방법:
 - Code 노드에 API 키 하드코딩
 - 워크플로우 JSON에 키 직접 입력
 - 로그에 민감 정보 출력
@@ -215,19 +215,19 @@ server {
 ## 6. 코드 노드 보안
 
 ```javascript
-// ❌ 위험: 사용자 입력을 eval로 실행
+// 위험: 사용자 입력을 eval로 실행
 const result = eval($json.userInput);  // 코드 주입 위험!
 
-// ✅ 안전: 입력값 검증 후 사용
+// 안전: 입력값 검증 후 사용
 const allowedValues = ['option1', 'option2', 'option3'];
 if (!allowedValues.includes($json.userChoice)) {
   throw new Error('Invalid choice');
 }
 
-// ❌ 위험: 사용자 입력을 SQL에 직접 삽입
+// 위험: 사용자 입력을 SQL에 직접 삽입
 const query = `SELECT * FROM users WHERE name = '${$json.name}'`;
 
-// ✅ 안전: 파라미터화된 쿼리 사용
+// 안전: 파라미터화된 쿼리 사용
 const query = 'SELECT * FROM users WHERE name = $1';
 const params = [$json.name];
 ```

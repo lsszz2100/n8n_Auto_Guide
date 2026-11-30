@@ -146,7 +146,7 @@ if (message === '/reset' || message === '대화 초기화') {
     json: {
       action: 'reset_session',
       sessionId: $json.sessionId,
-      reply: '대화 기록이 초기화되었습니다. 새로 시작해요! 😊'
+      reply: '대화 기록이 초기화되었습니다. 새로 시작해요! '
     }
   }];
 }

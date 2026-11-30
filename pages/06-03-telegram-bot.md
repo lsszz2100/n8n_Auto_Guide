@@ -75,7 +75,7 @@ return [{
 // Telegram 노드 설정
 {
   chatId: "{{ $json.chatId }}",
-  text: `안녕하세요, ${$json.username}님! 👋\n\n저는 업무 알림 봇입니다.\n\n사용 가능한 명령어:\n/help - 도움말\n/status - 시스템 상태\n/report - 오늘 현황`
+  text: `안녕하세요, ${$json.username}님! \n\n저는 업무 알림 봇입니다.\n\n사용 가능한 명령어:\n/help - 도움말\n/status - 시스템 상태\n/report - 오늘 현황`
 }
 ```
 
@@ -91,12 +91,12 @@ return [{
   reply_markup: {
     inline_keyboard: [
       [
-        { text: "📊 오늘 현황", callback_data: "report_today" },
-        { text: "📈 주간 리포트", callback_data: "report_week" }
+        { text: "오늘 현황", callback_data: "report_today" },
+        { text: "주간 리포트", callback_data: "report_week" }
       ],
       [
-        { text: "🔔 알림 설정", callback_data: "notifications" },
-        { text: "❓ 도움말", callback_data: "help" }
+        { text: "알림 설정", callback_data: "notifications" },
+        { text: "도움말", callback_data: "help" }
       ]
     ]
   }
@@ -131,13 +131,13 @@ return [{
 const order = $input.item.json;
 const adminChatId = '123456789'; // 관리자 Chat ID
 
-const message = `🛍️ *새 주문 알림*
+const message = `*새 주문 알림*
 
-📋 주문번호: \`${order.orderId}\`
-👤 고객: ${order.customerName}
-📦 상품: ${order.productName}
-💰 금액: ${order.amount.toLocaleString()}원
-🕐 시간: ${$now.toFormat('HH:mm:ss')}
+주문번호: \`${order.orderId}\`
+고객: ${order.customerName}
+상품: ${order.productName}
+금액: ${order.amount.toLocaleString()}원
+시간: ${$now.toFormat('HH:mm:ss')}
 
 [주문 관리 바로가기](https://admin.yourshop.com/orders/${order.orderId})`;
 

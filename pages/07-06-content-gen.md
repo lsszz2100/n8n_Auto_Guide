@@ -586,12 +586,12 @@ Slack 검토 요청 알림 설정:
 
     ─── A버전 (혜택/이성 중심) ───
     {{ $json.versionA.message }}
-    글자수: {{ $json.versionA.charCount }}자 {{ $json.versionA.overCharLimit ? "⚠️ 90자 초과" : "" }}
+    글자수: {{ $json.versionA.charCount }}자 {{ $json.versionA.overCharLimit ? "90자 초과" : "" }}
     전략: {{ $json.versionA.copywritingNote }}
 
     ─── B버전 (감성/스토리) ───
     {{ $json.versionB.message }}
-    글자수: {{ $json.versionB.charCount }}자 {{ $json.versionB.overCharLimit ? "⚠️ 90자 초과" : "" }}
+    글자수: {{ $json.versionB.charCount }}자 {{ $json.versionB.overCharLimit ? "90자 초과" : "" }}
     전략: {{ $json.versionB.copywritingNote }}
 
     시트에서 확인: https://docs.google.com/spreadsheets/d/YOUR_SHEET_ID

@@ -155,9 +155,9 @@ echo "=== n8n 업그레이드 후 검증 ==="
 
 # 1. 서비스 접근 가능 확인
 if curl -sf "$N8N_URL/healthz" > /dev/null; then
-  echo "✅ 서비스 접근 가능"
+  echo "서비스 접근 가능"
 else
-  echo "❌ 서비스 접근 불가"
+  echo "서비스 접근 불가"
   exit 1
 fi
 
@@ -166,14 +166,14 @@ WORKFLOW_COUNT=$(curl -sf \
   -H "X-N8N-API-KEY: $API_KEY" \
   "$N8N_URL/api/v1/workflows" | jq '.count')
 
-echo "✅ 워크플로우 수: $WORKFLOW_COUNT"
+echo "워크플로우 수: $WORKFLOW_COUNT"
 
 # 3. 활성 워크플로우 확인
 ACTIVE_COUNT=$(curl -sf \
   -H "X-N8N-API-KEY: $API_KEY" \
   "$N8N_URL/api/v1/workflows?active=true" | jq '.count')
 
-echo "✅ 활성 워크플로우: $ACTIVE_COUNT"
+echo "활성 워크플로우: $ACTIVE_COUNT"
 echo "=== 검증 완료 ==="
 ```
 

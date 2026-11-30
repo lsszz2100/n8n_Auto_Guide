@@ -115,8 +115,8 @@ n8n으로 n8n 자신을 백업하는 워크플로우:
   Content: {{ JSON.stringify($json.backup) }}
     ↓
 [IF: 저장 성공?]
-  True  → [Slack: ✅ 백업 완료 알림]
-  False → [Slack: ❌ 백업 실패 알림]
+  True  → [Slack: 백업 완료 알림]
+  False → [Slack: 백업 실패 알림]
 ```
 
 ## 워크플로우 내보내기/가져오기

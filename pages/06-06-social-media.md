@@ -520,7 +520,7 @@ Slack 알림 노드 (중요도 High/Critical일 때만):
 const tweet = $('Split In Batches').item.json;
 const ai = JSON.parse($('OpenAI: 중요도 판단').item.json.message.content);
 
-const emoji = ai.importance === 'Critical' ? '🚨' : '⚠️';
+const emoji = ai.importance === 'Critical' ? '[긴급]' : '[주의]';
 
 const message = [
   `${emoji} 경쟁사/키워드 모니터링 알림 (${ai.importance})`,

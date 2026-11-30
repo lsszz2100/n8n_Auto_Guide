@@ -30,7 +30,7 @@
 [Slack: 오류 알림]
   Channel: #n8n-alerts
   Message: |
-    🚨 *워크플로우 오류 발생*
+    - *워크플로우 오류 발생*
 
     *워크플로우*: {{ $json.workflow.name }}
     *오류 노드*: {{ $json.execution.error.node.name }}
@@ -38,7 +38,7 @@
     *실행 ID*: {{ $json.execution.id }}
     *발생 시각*: {{ $now.format('YYYY-MM-DD HH:mm:ss') }}
 
-    🔗 실행 확인: {{ $vars.N8N_URL }}/executions/{{ $json.execution.id }}
+    실행 확인: {{ $vars.N8N_URL }}/executions/{{ $json.execution.id }}
 ```
 
 **Error Trigger 설정:**
@@ -58,7 +58,7 @@
   Timeout: 10초
     ↓
 [IF: 응답 코드 200?]
-  False → [Slack: ❌ n8n 서버 응답 없음!]
+  False → [Slack: n8n 서버 응답 없음!]
            [SMS: 긴급 담당자 문자 발송]
 ```
 
@@ -90,7 +90,7 @@ if (missingWorkflows.length > 0) {
 }
     ↓
 [IF: 누락된 필수 워크플로우?]
-  → [Slack: ⚠️ 필수 워크플로우 비활성화 감지]
+  → [Slack: 필수 워크플로우 비활성화 감지]
 ```
 
 ## 3. 실행 성공률 모니터링
@@ -120,7 +120,7 @@ return [{
 }];
     ↓
 [IF: successRate < 90%]
-  → [Slack: ⚠️ 워크플로우 성공률 저하: {{ $json.successRate }}%]
+  → [Slack: 워크플로우 성공률 저하: {{ $json.successRate }}%]
 ```
 
 ## 4. 외부 서비스 모니터링
@@ -149,7 +149,7 @@ if (incidents.length > 0) {
 }
     ↓
 [IF: 이상 감지?]
-  → [Slack: 🔴 외부 서비스 장애 감지]
+  → [Slack: 외부 서비스 장애 감지]
 ```
 
 ## 5. 일일 운영 리포트
@@ -184,15 +184,15 @@ const top5 = Object.entries(byWorkflow)
 [Slack: 일일 운영 리포트]
   Channel: #ops-daily
   Blocks:
-    📊 n8n 일일 운영 리포트 ({{ yesterday.format('YYYY-MM-DD') }})
+    n8n 일일 운영 리포트 ({{ yesterday.format('YYYY-MM-DD') }})
 
     총 실행: {{ $json.stats.total }}건
-    성공: {{ $json.stats.success }}건 ✅
-    실패: {{ $json.stats.error }}건 ❌
+    성공: {{ $json.stats.success }}건
+    실패: {{ $json.stats.error }}건
     성공률: {{ ($json.stats.success / $json.stats.total * 100).toFixed(1) }}%
     평균 실행 시간: {{ ($json.stats.avgDuration / 1000).toFixed(1) }}초
 
-    🏆 가장 많이 실행된 워크플로우:
+    가장 많이 실행된 워크플로우:
     {{ $json.top5 }}
 ```
 
