@@ -13,7 +13,7 @@
 > 실무에 바로 쓰이는 AI 자동화 템플릿 모음  
 > 질문·공유·최신 업데이트 알림까지 한 번에!
 
-## O [ 단톡방 무료 입장 / 1:1 문의하기](https://open.kakao.com/o/s4OEqBai)
+## [단톡방 무료 입장 / 1:1 문의하기](https://open.kakao.com/o/s4OEqBai)
 
 ## 이 책을 쓰게 된 이유
 
