@@ -211,7 +211,7 @@ return [{
   False → Dead Letter Queue
 ```
 
-## `$workflow.setStaticData(`) — 실행 간 상태 유지
+## `$workflow.setStaticData()` — 실행 간 상태 유지
 
 워크플로우 실행이 끝나도 데이터를 보존하고 싶을 때 사용합니다.
 
