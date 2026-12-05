@@ -13,11 +13,11 @@ Anthropic의 Claude는 GPT와 함께 2026년 가장 많이 사용되는 AI 모�
 
 ## 2026년 Claude 모델 라인업
 
-| 모델 | 컨텍스트 | 비용 (Input/Output) | 특징 |
+| 모델 | 컨텍스트 | 비용 (Input/Output, USD) | 특징 |
 |------|----------|---------------------|------|
-| claude-opus-4 | 200K | $15/$75 per 1M | 최고 성능 |
-| claude-sonnet-4 | 200K | $3/$15 per 1M | 균형 잡힌 성능/비용 |
-| claude-haiku-4 | 200K | $0.8/$4 per 1M | 빠르고 저렴 |
+| claude-opus-4 | 200K | 15/75 per 1M | 최고 성능 |
+| claude-sonnet-4 | 200K | 3/15 per 1M | 균형 잡힌 성능/비용 |
+| claude-haiku-4 | 200K | 0.8/4 per 1M | 빠르고 저렴 |
 
 ## API 키 발급
 

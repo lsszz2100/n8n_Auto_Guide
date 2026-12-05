@@ -6,12 +6,12 @@ OpenAI는 GPT 시리즈를 API로 제공합니다. n8n은 OpenAI와 네이티브
 
 2026년 기준 주요 모델:
 
-| 모델 | 특징 | 비용 (Input/Output) | 추천 용도 |
+| 모델 | 특징 | 비용 (Input/Output, USD) | 추천 용도 |
 |------|------|---------------------|-----------|
-| gpt-4o | 빠름, 멀티모달 | $2.5/$10 per 1M tokens | 일반 텍스트 작업 |
-| gpt-4o-mini | 매우 저렴 | $0.15/$0.6 per 1M tokens | 분류, 단순 추출 |
-| o3 | 최고 추론 능력 | $10/$40 per 1M tokens | 복잡한 분석 |
-| o4-mini | 추론 + 저렴 | $1.1/$4.4 per 1M tokens | 코드, 수학 |
+| gpt-4o | 빠름, 멀티모달 | 2.5/10 per 1M tokens | 일반 텍스트 작업 |
+| gpt-4o-mini | 매우 저렴 | 0.15/0.6 per 1M tokens | 분류, 단순 추출 |
+| o3 | 최고 추론 능력 | 10/40 per 1M tokens | 복잡한 분석 |
+| o4-mini | 추론 + 저렴 | 1.1/4.4 per 1M tokens | 코드, 수학 |
 
 ## API 키 발급
 
