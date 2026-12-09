@@ -48,25 +48,25 @@ https://api.telegram.org/bot<토큰>/getUpdates
 
 ## 자주 하는 실수
 
-증상: `Bad Request: chat not found`.
-원인: 봇에게 한 번도 말을 걸지 않았거나, 채팅 ID가 틀렸거나, 봇이 그룹·채널에서 나갔습니다.
-해결: 봇과의 대화를 열어 시작을 누르고, `getUpdates`로 ID를 다시 확인합니다.
+- 증상: `Bad Request: chat not found`.
+- 원인: 봇에게 한 번도 말을 걸지 않았거나, 채팅 ID가 틀렸거나, 봇이 그룹·채널에서 나갔습니다.
+- 해결: 봇과의 대화를 열어 시작을 누르고, `getUpdates`로 ID를 다시 확인합니다.
 
-증상: `Forbidden: bot is not a member of the channel chat`.
-원인: 채널에 봇이 없습니다.
-해결: 채널 관리자 → 관리자 추가에서 봇을 넣고 게시 권한을 줍니다.
+- 증상: `Forbidden: bot is not a member of the channel chat`.
+- 원인: 채널에 봇이 없습니다.
+- 해결: 채널 관리자 → 관리자 추가에서 봇을 넣고 게시 권한을 줍니다.
 
-증상: `Forbidden: bot was blocked by the user`.
-원인: 사용자가 봇을 차단했습니다.
-해결: 차단을 해제해야 합니다. 자동화로는 풀 수 없습니다.
+- 증상: `Forbidden: bot was blocked by the user`.
+- 원인: 사용자가 봇을 차단했습니다.
+- 해결: 차단을 해제해야 합니다. 자동화로는 풀 수 없습니다.
 
-증상: `Conflict: can't use getUpdates method while webhook is active`.
-원인: 같은 봇에 웹훅이 이미 걸려 있는데 다른 곳에서 수신 대기를 시도했습니다. n8n 인스턴스 두 곳에 같은 봇을 넣었을 때 자주 납니다.
-해결: 한 인스턴스에서만 쓰거나, 다른 인스턴스의 워크플로를 끕니다.
+- 증상: `Conflict: can't use getUpdates method while webhook is active`.
+- 원인: 같은 봇에 웹훅이 이미 걸려 있는데 다른 곳에서 수신 대기를 시도했습니다. n8n 인스턴스 두 곳에 같은 봇을 넣었을 때 자주 납니다.
+- 해결: 한 인스턴스에서만 쓰거나, 다른 인스턴스의 워크플로를 끕니다.
 
-증상: 메시지가 깨지거나 `can't parse entities`가 난다.
-원인: Parse Mode를 Markdown이나 HTML로 두고 특수문자를 그대로 넣었습니다.
-해결: Parse Mode를 비우거나, 특수문자를 이스케이프합니다. 알림 용도라면 서식 없는 텍스트가 가장 안전합니다.
+- 증상: 메시지가 깨지거나 `can't parse entities`가 난다.
+- 원인: Parse Mode를 Markdown이나 HTML로 두고 특수문자를 그대로 넣었습니다.
+- 해결: Parse Mode를 비우거나, 특수문자를 이스케이프합니다. 알림 용도라면 서식 없는 텍스트가 가장 안전합니다.
 
 ## 주의사항
 

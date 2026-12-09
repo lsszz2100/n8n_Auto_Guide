@@ -429,3 +429,10 @@ Options:
 - 에러 처리: 행 존재 확인 후 Update vs Append 분기
 
 다음 레슨: Notion을 연동하여 프로젝트 관리를 자동화합니다.
+
+## 함께 보면 좋은 페이지
+
+- [12-01. n8n 구글 시트 연동하기 — 자주 막히는 5가지와 해결](https://wikidocs.net/512529)
+- [12-08. n8n 웹훅(Webhook) 사용법 — 테스트 URL과 운영 URL](https://wikidocs.net/512536)
+
+기준일 2026년 12월 9일.

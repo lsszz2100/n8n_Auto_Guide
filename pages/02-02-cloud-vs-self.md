@@ -130,3 +130,10 @@ n8n을 사용하는 방법은 크게 두 가지입니다:
 - VPS 중에서는 Hetzner(가성비)나 Oracle Cloud(무료 티어)가 인기
 
 **다음 레슨**: n8n Cloud에서 바로 시작하는 방법을 알아봅니다.
+
+## 함께 보면 좋은 페이지
+
+- [12-03. n8n vs Zapier 요금 비교 — 실행 수 기준 계산](https://wikidocs.net/512531)
+- [12-04. n8n 무료로 쓰는 한도 — Cloud 체험과 Community 차이](https://wikidocs.net/512532)
+
+기준일 2026년 12월 9일.

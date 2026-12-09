@@ -320,3 +320,10 @@ return [{ json: { cacheKey, emailContent: $json.emailContent } }];
 - 일일 사용량 모니터링으로 예상치 못한 비용 방지
 
 다음 레슨: Anthropic Claude를 n8n에 연동하는 방법을 배웁니다.
+
+## 함께 보면 좋은 페이지
+
+- [12-07. n8n ChatGPT API 비용 줄이기 — 모델·토큰·캐시](https://wikidocs.net/512535)
+- [12-03. n8n vs Zapier 요금 비교 — 실행 수 기준 계산](https://wikidocs.net/512531)
+
+기준일 2026년 12월 9일.

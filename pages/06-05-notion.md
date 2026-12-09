@@ -693,3 +693,10 @@ return [{ json: { tags: merged } }];
 - 대량 처리 시 SplitInBatches + Wait으로 API 속도 제한 방지
 
 다음 레슨: 소셜 미디어 자동 포스팅 시스템을 구현합니다.
+
+## 함께 보면 좋은 페이지
+
+- [12-12. n8n에 노션(Notion) 연결하기 — 통합 토큰과 페이지 공유](https://wikidocs.net/512540)
+- [12-01. n8n 구글 시트 연동하기 — 자주 막히는 5가지와 해결](https://wikidocs.net/512529)
+
+기준일 2026년 12월 9일.

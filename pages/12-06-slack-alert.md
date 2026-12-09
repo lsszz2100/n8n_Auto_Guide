@@ -57,25 +57,25 @@
 
 ## 자주 하는 실수
 
-증상: `channel_not_found`.
-원인: 채널 ID가 틀렸거나, 봇이 비공개 채널에 초대되지 않았습니다.
-해결: 주소에서 ID를 다시 복사하고 `/invite`로 봇을 넣습니다.
+- 증상: `channel_not_found`.
+- 원인: 채널 ID가 틀렸거나, 봇이 비공개 채널에 초대되지 않았습니다.
+- 해결: 주소에서 ID를 다시 복사하고 `/invite`로 봇을 넣습니다.
 
-증상: `not_in_channel`.
-원인: 공개 채널이지만 봇이 참여하지 않았습니다.
-해결: 같은 방법으로 초대합니다. 공개 채널도 기본은 초대가 필요합니다.
+- 증상: `not_in_channel`.
+- 원인: 공개 채널이지만 봇이 참여하지 않았습니다.
+- 해결: 같은 방법으로 초대합니다. 공개 채널도 기본은 초대가 필요합니다.
 
-증상: `missing_scope`, `needed: chat:write`.
-원인: 매니페스트를 붙이지 않고 앱을 만들었거나, 권한 추가 후 재설치하지 않았습니다.
-해결: OAuth & Permissions에서 권한을 추가하고 Reinstall to Workspace를 누릅니다. 재설치 전 토큰은 새 권한을 갖지 않습니다.
+- 증상: `missing_scope`, `needed: chat:write`.
+- 원인: 매니페스트를 붙이지 않고 앱을 만들었거나, 권한 추가 후 재설치하지 않았습니다.
+- 해결: OAuth & Permissions에서 권한을 추가하고 Reinstall to Workspace를 누릅니다. 재설치 전 토큰은 새 권한을 갖지 않습니다.
 
-증상: `invalid_auth`, `token_revoked`.
-원인: 토큰이 재발급됐거나 앱이 제거됐습니다.
-해결: 새 Bot 토큰을 받아 자격 증명을 갱신합니다. 토큰 로테이션을 켠 워크스페이스는 주기적 갱신이 필요합니다.
+- 증상: `invalid_auth`, `token_revoked`.
+- 원인: 토큰이 재발급됐거나 앱이 제거됐습니다.
+- 해결: 새 Bot 토큰을 받아 자격 증명을 갱신합니다. 토큰 로테이션을 켠 워크스페이스는 주기적 갱신이 필요합니다.
 
-증상: Slack Trigger가 붙지 않는다.
-원인: Event Subscriptions가 꺼져 있거나 Request URL이 n8n의 공개 주소가 아닙니다. 슬랙은 앱당 요청 URL 하나만 허용합니다.
-해결: Event Subscriptions를 켜고 n8n의 운영 웹훅 URL을 넣습니다. 테스트는 테스트 URL로 먼저 확인한 뒤 운영 URL로 바꿉니다.
+- 증상: Slack Trigger가 붙지 않는다.
+- 원인: Event Subscriptions가 꺼져 있거나 Request URL이 n8n의 공개 주소가 아닙니다. 슬랙은 앱당 요청 URL 하나만 허용합니다.
+- 해결: Event Subscriptions를 켜고 n8n의 운영 웹훅 URL을 넣습니다. 테스트는 테스트 URL로 먼저 확인한 뒤 운영 URL로 바꿉니다.
 
 ## 주의사항
 

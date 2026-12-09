@@ -334,3 +334,10 @@ const value = $json?.nested?.field ?? '기본값';
 - 유용한 에러 알림에는 시간, 위치, 내용, 영향, 조치방법 포함
 
 **다음 레슨**: 워크플로우의 문제를 찾고 해결하는 디버깅 기법을 배웁니다.
+
+## 함께 보면 좋은 페이지
+
+- [12-10. n8n 오류가 났을 때 해결법 — Error Workflow](https://wikidocs.net/512538)
+- [12-08. n8n 웹훅(Webhook) 사용법 — 테스트 URL과 운영 URL](https://wikidocs.net/512536)
+
+기준일 2026년 12월 9일.

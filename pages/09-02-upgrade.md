@@ -231,3 +231,10 @@ Settings → Updates
 - 문제 시 이전 이미지 태그로 즉시 롤백
 
 **다음 레슨**: 팀과 함께 n8n을 효율적으로 협업하는 방법을 알아봅니다.
+
+## 함께 보면 좋은 페이지
+
+- [12-11. n8n Docker 업데이트 방법 — Compose 기준](https://wikidocs.net/512539)
+- [12-04. n8n 무료로 쓰는 한도 — Cloud 체험과 Community 차이](https://wikidocs.net/512532)
+
+기준일 2026년 12월 9일.

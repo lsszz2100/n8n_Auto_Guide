@@ -705,3 +705,10 @@ Gmail 오류 안내 이메일 노드 (유효성 검사 실패 시):
 - 중복 처리 방지 로직으로 멱등성(Idempotency) 확보
 
 **다음 레슨**: CRM 영업 자동화로 영업 생산성을 극대화합니다.
+
+## 함께 보면 좋은 페이지
+
+- [12-08. n8n 웹훅(Webhook) 사용법 — 테스트 URL과 운영 URL](https://wikidocs.net/512536)
+- [12-10. n8n 오류가 났을 때 해결법 — Error Workflow](https://wikidocs.net/512538)
+
+기준일 2026년 12월 9일.

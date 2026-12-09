@@ -198,3 +198,10 @@ return [{ json: { action: 'allow', ...$json } }];
 - Chat ID 기반 사용자 권한 관리로 보안 강화
 
 **다음 레슨**: Google Sheets를 활용한 데이터 자동화를 구현합니다.
+
+## 함께 보면 좋은 페이지
+
+- [12-05. n8n 텔레그램 봇 만들기 — BotFather부터 전송 확인까지](https://wikidocs.net/512533)
+- [12-02. n8n 카카오톡 알림 보내기 — 나에게 보내기 API 설정](https://wikidocs.net/512530)
+
+기준일 2026년 12월 9일.

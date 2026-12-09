@@ -75,21 +75,21 @@ Authentication을 Body로 두는 것이 핵심입니다. 기본값인 Header로 
 
 ## 자주 하는 실수
 
-증상: 401 Unauthorized, `msg`에 토큰 관련 문구가 나온다.
-원인: 자격 증명의 Scope가 비었거나, Authentication이 Header로 되어 있거나, 카카오 로그인 사용 설정이 꺼져 있습니다.
-해결: Scope에 `talk_message`를 넣고 Authentication을 Body로 바꾼 뒤 다시 연결합니다.
+- 증상: 401 Unauthorized, `msg`에 토큰 관련 문구가 나온다.
+- 원인: 자격 증명의 Scope가 비었거나, Authentication이 Header로 되어 있거나, 카카오 로그인 사용 설정이 꺼져 있습니다.
+- 해결: Scope에 `talk_message`를 넣고 Authentication을 Body로 바꾼 뒤 다시 연결합니다.
 
-증상: 403, `insufficient scopes` 또는 `[talk_message] scopes ... Enable it first`.
-원인: 동의항목에서 카카오톡 메시지 전송이 꺼져 있습니다.
-해결: 콘솔에서 켜고, 기존 토큰은 범위가 반영되지 않으므로 자격 증명을 다시 연결합니다.
+- 증상: 403, `insufficient scopes` 또는 `[talk_message] scopes ... Enable it first`.
+- 원인: 동의항목에서 카카오톡 메시지 전송이 꺼져 있습니다.
+- 해결: 콘솔에서 켜고, 기존 토큰은 범위가 반영되지 않으므로 자격 증명을 다시 연결합니다.
 
-증상: 400, `template_object is invalid`.
-원인: 본문을 JSON으로 보냈거나, 따옴표 이스케이프가 깨졌습니다.
-해결: Body Content Type을 Form Urlencoded로 두고, `template_object` 값 칸에 한 줄 JSON 문자열을 넣습니다. n8n 표현식으로 조립할 때는 `JSON.stringify()`를 써서 문자열로 만듭니다.
+- 증상: 400, `template_object is invalid`.
+- 원인: 본문을 JSON으로 보냈거나, 따옴표 이스케이프가 깨졌습니다.
+- 해결: Body Content Type을 Form Urlencoded로 두고, `template_object` 값 칸에 한 줄 JSON 문자열을 넣습니다. n8n 표현식으로 조립할 때는 `JSON.stringify()`를 써서 문자열로 만듭니다.
 
-증상: 며칠 잘 되다가 갑자기 알림이 끊긴다.
-원인: 리프레시 토큰이 회전했거나 만료됐습니다. 카카오는 리프레시 토큰 만료가 한 달 안쪽으로 남으면 갱신 응답에 새 토큰을 함께 내려줍니다.
-해결: 자격 증명 방식(OAuth2)을 쓰면 n8n이 새 토큰을 저장합니다. 반면 노드 파라미터에 액세스 토큰을 직접 적어 두면 갱신되지 않아 반드시 끊깁니다.
+- 증상: 며칠 잘 되다가 갑자기 알림이 끊긴다.
+- 원인: 리프레시 토큰이 회전했거나 만료됐습니다. 카카오는 리프레시 토큰 만료가 한 달 안쪽으로 남으면 갱신 응답에 새 토큰을 함께 내려줍니다.
+- 해결: 자격 증명 방식(OAuth2)을 쓰면 n8n이 새 토큰을 저장합니다. 반면 노드 파라미터에 액세스 토큰을 직접 적어 두면 갱신되지 않아 반드시 끊깁니다.
 
 ## 주의사항
 
