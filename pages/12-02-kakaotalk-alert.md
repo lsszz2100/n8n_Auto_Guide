@@ -100,11 +100,11 @@ Authentication을 Body로 두는 것이 핵심입니다. 기본값인 Header로 
 
 ## 관련 페이지
 
-- [12-05. n8n 텔레그램 봇 만들기]({{LINK:12-05}})
-- [12-06. n8n 슬랙 알림 자동화]({{LINK:12-06}})
+- [12-05. n8n 텔레그램 봇 만들기](https://wikidocs.net/512533)
+- [12-06. n8n 슬랙 알림 자동화](https://wikidocs.net/512534)
 - [03-07. HTTP Request 노드로 API 호출](https://wikidocs.net/338266)
 - [04-06. 에러 핸들링 완전 가이드](https://wikidocs.net/338275)
-- [12-09. n8n 스케줄러(Cron) 설정]({{LINK:12-09}})
+- [12-09. n8n 스케줄러(Cron) 설정](https://wikidocs.net/512537)
 
 ## 참고한 공식 문서
 

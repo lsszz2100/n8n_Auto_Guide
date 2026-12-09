@@ -90,10 +90,10 @@
 ## 관련 페이지
 
 - [06-05. n8n Notion(노션) 연동 자동화](https://wikidocs.net/338291)
-- [12-01. n8n 구글 시트 연동하기]({{LINK:12-01}})
-- [12-07. n8n ChatGPT API 비용 줄이기]({{LINK:12-07}})
+- [12-01. n8n 구글 시트 연동하기](https://wikidocs.net/512529)
+- [12-07. n8n ChatGPT API 비용 줄이기](https://wikidocs.net/512535)
 - [03-07. HTTP Request 노드로 API 호출](https://wikidocs.net/338266)
-- [12-10. n8n 오류가 났을 때 해결법]({{LINK:12-10}})
+- [12-10. n8n 오류가 났을 때 해결법](https://wikidocs.net/512538)
 
 ## 참고한 공식 문서
 

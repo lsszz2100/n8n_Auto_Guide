@@ -56,7 +56,7 @@ n8n Cloud는 요금제에 AI 크레딧이 포함되고, API 키 없이 모델을
 - [07-01. n8n에 ChatGPT(OpenAI) API 연결하기](https://wikidocs.net/338296)
 - [05-06. 메모리와 컨텍스트 관리](https://wikidocs.net/338284)
 - [05-05. AI 프롬프팅 전략](https://wikidocs.net/338283)
-- [12-03. n8n vs Zapier 요금 비교]({{LINK:12-03}})
+- [12-03. n8n vs Zapier 요금 비교](https://wikidocs.net/512531)
 - [08-04. 성능 최적화 전략](https://wikidocs.net/338307)
 
 ## 참고한 공식 문서

@@ -94,8 +94,8 @@ Google Sheets 노드의 Resource를 Sheet Within Document로 두고 Operation을
 
 - [06-04. n8n 구글 시트 자동화 — 읽기·쓰기·트리거](https://wikidocs.net/338290)
 - [03-07. HTTP Request 노드로 API 호출](https://wikidocs.net/338266)
-- [12-12. n8n에 노션(Notion) 연결하기]({{LINK:12-12}})
-- [12-08. n8n 웹훅(Webhook) 사용법]({{LINK:12-08}})
+- [12-12. n8n에 노션(Notion) 연결하기](https://wikidocs.net/512540)
+- [12-08. n8n 웹훅(Webhook) 사용법](https://wikidocs.net/512536)
 
 ## 참고한 공식 문서
 

@@ -85,8 +85,8 @@ n8n의 Cron은 초까지 포함해 여섯 칸입니다. 일반적인 리눅스 C
 
 - [04-02. 트리거 종류와 실전 활용](https://wikidocs.net/338271)
 - [03-02. 트리거 노드 종류와 활용](https://wikidocs.net/338261)
-- [12-04. n8n 무료로 쓰는 한도]({{LINK:12-04}})
-- [12-10. n8n 오류가 났을 때 해결법]({{LINK:12-10}})
+- [12-04. n8n 무료로 쓰는 한도](https://wikidocs.net/512532)
+- [12-10. n8n 오류가 났을 때 해결법](https://wikidocs.net/512538)
 - [02-04. n8n Docker 설치 방법 (Windows·macOS·Ubuntu)](https://wikidocs.net/338254)
 
 ## 참고한 공식 문서

@@ -77,9 +77,9 @@ https://api.telegram.org/bot<토큰>/getUpdates
 ## 관련 페이지
 
 - [06-03. n8n 텔레그램 봇 만들기](https://wikidocs.net/338289)
-- [12-06. n8n 슬랙 알림 자동화]({{LINK:12-06}})
-- [12-02. n8n 카카오톡 알림 보내기]({{LINK:12-02}})
-- [12-10. n8n 오류가 났을 때 해결법]({{LINK:12-10}})
+- [12-06. n8n 슬랙 알림 자동화](https://wikidocs.net/512534)
+- [12-02. n8n 카카오톡 알림 보내기](https://wikidocs.net/512530)
+- [12-10. n8n 오류가 났을 때 해결법](https://wikidocs.net/512538)
 - [09-04. 모니터링과 알림 설정](https://wikidocs.net/338313)
 
 ## 참고한 공식 문서

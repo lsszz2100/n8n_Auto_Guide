@@ -86,10 +86,10 @@
 ## 관련 페이지
 
 - [06-02. n8n 슬랙(Slack) 봇 만들기](https://wikidocs.net/338288)
-- [12-05. n8n 텔레그램 봇 만들기]({{LINK:12-05}})
-- [12-10. n8n 오류가 났을 때 해결법]({{LINK:12-10}})
+- [12-05. n8n 텔레그램 봇 만들기](https://wikidocs.net/512533)
+- [12-10. n8n 오류가 났을 때 해결법](https://wikidocs.net/512538)
 - [09-04. 모니터링과 알림 설정](https://wikidocs.net/338313)
-- [12-07. n8n ChatGPT API 비용 줄이기]({{LINK:12-07}})
+- [12-07. n8n ChatGPT API 비용 줄이기](https://wikidocs.net/512535)
 
 ## 참고한 공식 문서
 

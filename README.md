@@ -10,7 +10,7 @@ n8n 설치부터 AI 에이전트까지, 101개 페이지로 따라 만드는 한
 
 대상 독자: 반복 업무를 자동화하려는 직장인과 프리랜서, n8n을 처음 설치하는 입문자, AI 모델을 업무 흐름에 붙이려는 개발자와 기획자.
 
-전자책(PDF·EPUB) 구매: https://wikidocs.net/buy/ebook/19485 (6,000원)
+전자책(PDF·EPUB) 구매: [구매 페이지 열기](https://wikidocs.net/buy/ebook/19485), 6,000원
 
 ## 목차 미리보기
 
@@ -20,8 +20,8 @@ n8n 설치부터 AI 에이전트까지, 101개 페이지로 따라 만드는 한
 - [06-03. n8n 텔레그램 봇 만들기](https://wikidocs.net/338289)
 - [07-01. n8n에 ChatGPT(OpenAI) API 연결하기](https://wikidocs.net/338296)
 - [11-01. n8n 3.0에서 무엇이 바뀌나 — breaking changes 정리](https://wikidocs.net/504002)
-- [12-03. n8n vs Zapier 요금 비교 — 실행 수 기준 계산](https://wikidocs.net/book/19485)
-- [12-04. n8n 무료로 쓰는 한도 — Cloud 체험과 Community 차이](https://wikidocs.net/book/19485)
+- [12-03. n8n vs Zapier 요금 비교 — 실행 수 기준 계산](https://wikidocs.net/512531)
+- [12-04. n8n 무료로 쓰는 한도 — Cloud 체험과 Community 차이](https://wikidocs.net/512532)
 
 n8n은 서버에 직접 설치하면 워크플로우 수에 제한 없이 쓸 수 있는 오픈소스 자동화 도구입니다. 이 책은 n8n을 처음 설치하는 단계에서 시작해, ChatGPT·Claude·Gemini를 붙인 AI 에이전트와 매일 자동으로 도는 실무 워크플로우까지 순서대로 만들어 봅니다. 2026년 12월 기준 n8n 3.5의 변경 사항과 MCP 연결 방법을 반영했습니다.
 

@@ -99,7 +99,7 @@ docker run -d --name n8n -p 5678:5678 \
 - [02-04. n8n Docker 설치 방법 (Windows·macOS·Ubuntu)](https://wikidocs.net/338254)
 - [09-01. 백업과 복원](https://wikidocs.net/338310)
 - [11-02. 3.0 업그레이드 실전 — Migration Report 사용법](https://wikidocs.net/504003)
-- [12-03. n8n vs Zapier 요금 비교]({{LINK:12-03}})
+- [12-03. n8n vs Zapier 요금 비교](https://wikidocs.net/512531)
 
 ## 참고한 공식 문서
 

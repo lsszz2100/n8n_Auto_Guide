@@ -74,8 +74,8 @@ Zapier는 연 결제가 월 결제보다 33퍼센트쌉니다. 한도를 넘으�
 
 - [02-02. n8n Cloud와 셀프 호스팅 비교 — 비용과 차이](https://wikidocs.net/338252)
 - [02-01. n8n이란? Zapier·Make와 다른 점](https://wikidocs.net/338251)
-- [12-04. n8n 무료로 쓰는 한도]({{LINK:12-04}})
-- [12-11. n8n Docker 업데이트 방법]({{LINK:12-11}})
+- [12-04. n8n 무료로 쓰는 한도](https://wikidocs.net/512532)
+- [12-11. n8n Docker 업데이트 방법](https://wikidocs.net/512539)
 - [08-04. 성능 최적화 전략](https://wikidocs.net/338307)
 
 ## 참고한 공식 문서

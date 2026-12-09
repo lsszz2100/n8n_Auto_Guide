@@ -72,8 +72,8 @@
 
 - [06-07. n8n 웹훅(Webhook)으로 외부 서비스 연결하기](https://wikidocs.net/338293)
 - [03-07. HTTP Request 노드로 API 호출](https://wikidocs.net/338266)
-- [12-01. n8n 구글 시트 연동하기]({{LINK:12-01}})
-- [12-10. n8n 오류가 났을 때 해결법]({{LINK:12-10}})
+- [12-01. n8n 구글 시트 연동하기](https://wikidocs.net/512529)
+- [12-10. n8n 오류가 났을 때 해결법](https://wikidocs.net/512538)
 - [08-05. 보안 모범 사례](https://wikidocs.net/338308)
 
 ## 참고한 공식 문서

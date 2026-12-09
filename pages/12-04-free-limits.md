@@ -71,8 +71,8 @@ Community Edition은 무료지만 조건이 있습니다. 내부 업무 자동�
 
 - [02-03. n8n Cloud 무료로 시작하기](https://wikidocs.net/338253)
 - [02-04. n8n Docker 설치 방법 (Windows·macOS·Ubuntu)](https://wikidocs.net/338254)
-- [12-03. n8n vs Zapier 요금 비교]({{LINK:12-03}})
-- [12-09. n8n 스케줄러(Cron) 설정]({{LINK:12-09}})
+- [12-03. n8n vs Zapier 요금 비교](https://wikidocs.net/512531)
+- [12-09. n8n 스케줄러(Cron) 설정](https://wikidocs.net/512537)
 - [09-04. 모니터링과 알림 설정](https://wikidocs.net/338313)
 
 ## 참고한 공식 문서
