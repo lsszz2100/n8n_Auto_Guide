@@ -56,15 +56,15 @@ Gmail, Slack, Notion, Google Sheets, Airtable, HubSpot, Stripe, AWS 등 거의 �
 
 ### 필수 준비물
 
-- [ ] 인터넷이 연결된 컴퓨터
-- [ ] 웹 브라우저 (Chrome 또는 Edge 권장)
-- [ ] n8n Cloud 무료 계정 또는 Docker 환경
+- 인터넷이 연결된 컴퓨터
+- 웹 브라우저 (Chrome 또는 Edge 권장)
+- n8n Cloud 무료 계정 또는 Docker 환경
 
 ### 선택 준비물 (7장 이후 필요)
 
-- [ ] OpenAI API 키 (platform.openai.com)
-- [ ] Anthropic API 키 (console.anthropic.com)
-- [ ] Google Cloud 계정 (Google Sheets, Gmail 연동 시)
+- OpenAI API 키 (platform.openai.com)
+- Anthropic API 키 (console.anthropic.com)
+- Google Cloud 계정 (Google Sheets, Gmail 연동 시)
 
 ### 사전 지식
 
