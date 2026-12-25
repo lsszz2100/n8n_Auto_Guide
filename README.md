@@ -12,7 +12,7 @@ n8n 설치부터 AI 에이전트까지, 101개 페이지로 따라 만드는 한
 
 대상 독자: 반복 업무를 자동화하려는 직장인과 프리랜서, n8n을 처음 설치하는 입문자, AI 모델을 업무 흐름에 붙이려는 개발자와 기획자.
 
-전자책(PDF·EPUB) 구매: [구매 페이지 열기](https://wikidocs.net/buy/ebook/19485), 6,000원
+전자책(PDF·EPUB) 구매: [구매 페이지 열기](https://wikidocs.net/buy/ebook/19485), 6,000원 · [예스24](https://www.yes24.com/product/goods/203153782) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013904025)
 
 ## 목차 미리보기
 
@@ -29,13 +29,13 @@ n8n 설치부터 AI 에이전트까지, 101개 페이지로 따라 만드는 한
 
 AI_Innovation_Studio가 함께 낸 책입니다. 모두 위키독스에서 본문을 무료로 읽을 수 있고, 전자책으로도 판매합니다.
 
-- [Claude 기초부터 고급까지 100](https://wikidocs.net/book/19729) — 9,000원 · [예스24](https://www.yes24.com/product/goods/203153839)
-- [GPT & Codex 기초부터 고급까지 100](https://wikidocs.net/book/20375) — 9,000원 · [예스24](https://www.yes24.com/product/goods/203153843)
-- [처음 시작하는 Gemini Omni](https://wikidocs.net/book/19471) — 9,000원 · [예스24](https://www.yes24.com/product/goods/203153770)
-- [Claude Architect 자격증 준비 가이드](https://wikidocs.net/book/19518) — 8,000원 · [예스24](https://www.yes24.com/product/goods/203153777)
+- [Claude 기초부터 고급까지 100](https://wikidocs.net/book/19729) — 9,000원 · [예스24](https://www.yes24.com/product/goods/203153839) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013911851)
+- [GPT & Codex 기초부터 고급까지 100](https://wikidocs.net/book/20375) — 9,000원 · [예스24](https://www.yes24.com/product/goods/203153843) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013911921)
+- [처음 시작하는 Gemini Omni](https://wikidocs.net/book/19471) — 9,000원 · [예스24](https://www.yes24.com/product/goods/203153770) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013903913)
+- [Claude Architect 자격증 준비 가이드](https://wikidocs.net/book/19518) — 8,000원 · [예스24](https://www.yes24.com/product/goods/203153777) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013903921)
 - [피클 초급자 자동화 프로젝트: 블로그 편](https://wikidocs.net/book/22343) — 6,000원 · [예스24](https://www.yes24.com/product/goods/203153790) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013904033)
 - [피클 초급자 자동화 프로젝트: 쇼츠 편](https://wikidocs.net/book/22358) — 6,000원 · [예스24](https://www.yes24.com/product/goods/203153793) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013904050)
-- [말로 만드는 안드로이드 앱: 구글 AI 스튜디오 바이브코딩](https://wikidocs.net/book/22421) — 6,000원
+- [말로 만드는 안드로이드 앱: 구글 AI 스튜디오 바이브코딩](https://wikidocs.net/book/22421) — 6,000원 · [예스24](https://www.yes24.com/product/goods/203297514) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013916286)
 
 n8n은 서버에 직접 설치하면 워크플로우 수에 제한 없이 쓸 수 있는 오픈소스 자동화 도구입니다. 이 책은 n8n을 처음 설치하는 단계에서 시작해, ChatGPT·Claude·Gemini를 붙인 AI 에이전트와 매일 자동으로 도는 실무 워크플로우까지 순서대로 만들어 봅니다. 2026년 12월 기준 n8n 3.5의 변경 사항과 MCP 연결 방법을 반영했습니다.
 
