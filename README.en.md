@@ -29,7 +29,7 @@ A 101-page Korean hands-on book that takes you from installing n8n to running AI
 
 ## About the book
 
-Self-hosted n8n is an open-source automation tool with no limit on the number of workflows. This book starts at the first installation and builds, in order, AI agents wired to ChatGPT, Claude and Gemini and the operational workflows that run by themselves every day. It reflects the n8n 3.5 changes and the MCP connection method as of December 2026.
+Self-hosted n8n is an open-source automation tool with no limit on the number of workflows. This book starts at the first installation and builds, in order, AI agents wired to ChatGPT, Claude and Gemini and the operational workflows that run by themselves every day. It reflects the n8n 3.x changes (stable 3.7.6 as of December 25, 2026) and the MCP connection method.
 
 ### Questions this book answers
 

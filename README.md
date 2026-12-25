@@ -37,7 +37,7 @@ AI_Innovation_Studio가 함께 낸 책입니다. 모두 위키독스에서 본�
 - [피클 초급자 자동화 프로젝트: 쇼츠 편](https://wikidocs.net/book/22358) — 6,000원 · [예스24](https://www.yes24.com/product/goods/203153793) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013904050)
 - [말로 만드는 안드로이드 앱: 구글 AI 스튜디오 바이브코딩](https://wikidocs.net/book/22421) — 6,000원 · [예스24](https://www.yes24.com/product/goods/203297514) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013916286)
 
-n8n은 서버에 직접 설치하면 워크플로우 수에 제한 없이 쓸 수 있는 오픈소스 자동화 도구입니다. 이 책은 n8n을 처음 설치하는 단계에서 시작해, ChatGPT·Claude·Gemini를 붙인 AI 에이전트와 매일 자동으로 도는 실무 워크플로우까지 순서대로 만들어 봅니다. 2026년 12월 기준 n8n 3.5의 변경 사항과 MCP 연결 방법을 반영했습니다.
+n8n은 서버에 직접 설치하면 워크플로우 수에 제한 없이 쓸 수 있는 오픈소스 자동화 도구입니다. 이 책은 n8n을 처음 설치하는 단계에서 시작해, ChatGPT·Claude·Gemini를 붙인 AI 에이전트와 매일 자동으로 도는 실무 워크플로우까지 순서대로 만들어 봅니다. 2026년 12월 기준 n8n 3.x(12월 25일 현재 안정 버전 3.7.6)의 변경 사항과 MCP 연결 방법을 반영했습니다.
 
 이 책에서 답을 얻는 질문
 

@@ -1,3 +1,5 @@
+> 모델 이름과 가격은 2026년 12월 25일 기준으로 고쳤습니다.
+
 ## 레슨 5.2: n8n과 AI 연동하기
 
 ## 지원하는 AI 제공업체
@@ -6,12 +8,12 @@ n8n은 주요 AI 제공업체를 모두 지원합니다.
 
 | 제공업체 | 주요 모델 | 특징 |
 |---------|---------|------|
-| OpenAI | GPT-4o, GPT-4o mini, o1 | 가장 광범위하게 사용, 풍부한 생태계 |
-| Anthropic | Claude Sonnet 4, Claude Haiku 4 | 긴 컨텍스트, 정교한 추론 |
-| Google AI | Gemini 1.5 Pro, Gemini Flash | 멀티모달, 구글 생태계 연동 |
+| OpenAI | GPT-6.3 Astra, GPT-6.2 Sol, GPT-6.1 Terra, GPT-6 Luna | 가장 광범위하게 사용, 풍부한 생태계 |
+| Anthropic | Claude Opus 5.6, Claude Sonnet 5.6, Claude Haiku 5.5 | 100만 토큰 컨텍스트, 정교한 추론 |
+| Google AI | Gemini Helium, Gemini 4 Neon, Gemini 4 Carbon, Gemini 3.5 Flash-Lite | 멀티모달, 구글 생태계 연동 |
 | Mistral | Mistral Large, Mixtral | 오픈소스 기반, 비용 효율 |
 | Ollama | Llama 3, Mistral 등 | 완전 로컬 실행, 무료 |
-| Azure OpenAI | GPT-4o (Azure 호스팅) | 기업 보안, 규정 준수 |
+| Azure OpenAI | Azure 호스팅 모델 | 기업 보안, 규정 준수 |
 
 ## OpenAI 연동
 
@@ -38,17 +40,16 @@ n8n은 주요 AI 제공업체를 모두 지원합니다.
 ```
 AI Agent 노드 추가 → Chat Model 선택 →
 "OpenAI Chat Model" 추가 → Credential 선택 →
-Model: gpt-4o 선택
+Model: gpt-6.2-sol 선택
 ```
 
 ### OpenAI 모델 선택 가이드
 
 ```
-GPT-4o           → 가장 강력, 멀티모달(이미지), 비용 중간
-GPT-4o mini      → 빠르고 저렴, 일반 작업에 충분
-o1-preview       → 복잡한 추론, 수학/코딩, 느리고 비쌈
-o1-mini          → 추론 특화, o1보다 빠르고 저렴
-GPT-3.5 Turbo    → 가장 저렴, 단순 작업
+GPT-6.3 Astra    → 가장 강력, 오디오·영상 이해, 입력 8달러·출력 40달러
+GPT-6.2 Sol      → 일상 코딩·문서·계획, 입력 2달러·출력 10달러
+GPT-6.1 Terra    → 빠른 글쓰기·이미지 이해, 입력 1달러·출력 5달러
+GPT-6 Luna       → 가장 저렴, 분류·추출·요약, 입력 0.10달러·출력 0.50달러
 ```
 
 ## Anthropic 연동
@@ -73,15 +74,15 @@ GPT-3.5 Turbo    → 가장 저렴, 단순 작업
 ### Anthropic 모델 선택 가이드
 
 ```
-Claude Opus 4       → 최고 성능, 복잡한 추론
-Claude Sonnet 4     → 균형 잡힌 성능/비용, 일반 작업 권장
-Claude Haiku 4      → 가장 빠르고 저렴, 단순 작업
+Claude Opus 5.6     → 최고 성능, 복잡한 추론, 입력 4달러·출력 20달러
+Claude Sonnet 5.6   → 균형 잡힌 성능/비용, 일반 작업 권장, 입력 2달러·출력 10달러
+Claude Haiku 5.5    → 가장 빠르고 저렴, 단순 작업, 입력 0.10달러부터
 ```
 
 **Claude의 강점:**
-- 200K 토큰 컨텍스트 윈도우 (약 150,000단어)
+- 100만 토큰 컨텍스트 윈도우(최신 5.x 모델)
 - 긴 문서 요약, 대규모 코드베이스 분석에 탁월
-- 안전하고 도움이 되는 답변
+- Opus 5.6과 Sonnet 5.6은 사고(thinking)가 항상 켜져 있고 effort로 강도를 조절합니다. HTTP Request 노드로 직접 부를 때는 temperature·top_p·top_k를 빼고 `output_config`의 `effort`를 씁니다.
 
 ## Google AI 연동
 
@@ -106,9 +107,10 @@ Claude Haiku 4      → 가장 빠르고 저렴, 단순 작업
 ### Google AI 모델 선택 가이드
 
 ```
-Gemini 1.5 Pro     → 가장 강력, 1M 토큰 컨텍스트, 멀티모달
-Gemini 1.5 Flash   → 빠르고 저렴, Gemini Pro의 경량 버전
-Gemini 1.0 Pro     → 이전 버전, 안정적
+Gemini Helium      → 일반 작업의 기본값, 무료 등급 가능, 입력 1.50달러·출력 7.50달러
+Gemini 4 Neon      → 프런티어급, 복잡한 소프트웨어 작업, 입력 3달러·출력 15달러
+Gemini 4 Carbon    → 가장 깊은 추론, 입력 4달러·출력 20달러
+Gemini 3.5 Flash-Lite → 가장 빠르고 저렴, 입력 0.30달러·출력 2.50달러
 ```
 
 ## Ollama (로컬 LLM) 연동
@@ -154,24 +156,24 @@ phi3:mini      → 초경량, 4GB RAM으로 가능
 
 | 작업 유형 | 추천 모델 | 이유 |
 |---------|---------|------|
-| 일반 텍스트 처리 | GPT-4o mini | 속도/비용/성능 균형 |
-| 긴 문서 요약 | Claude Sonnet 4 | 200K 컨텍스트 |
-| 이미지 분석 | GPT-4o 또는 Gemini 1.5 Pro | 멀티모달 |
-| 코드 생성/분석 | Claude Sonnet 4 | 코딩 성능 우수 |
-| 대량 처리 (비용 중시) | GPT-4o mini 또는 Gemini Flash | 가장 저렴 |
+| 일반 텍스트 처리 | GPT-6.2 Sol 또는 Gemini Helium | 속도/비용/성능 균형 |
+| 긴 문서 요약 | Claude Sonnet 5.6 | 100만 토큰 컨텍스트 |
+| 이미지 분석 | GPT-6.1 Terra 또는 Gemini Helium | 멀티모달 |
+| 코드 생성/분석 | Claude Sonnet 5.6 | 코딩 성능 우수 |
+| 대량 처리 (비용 중시) | GPT-6 Luna 또는 Gemini 3.5 Flash-Lite | 가장 저렴 |
 | 보안 민감 데이터 | Ollama (로컬) | 외부 전송 없음 |
-| 복잡한 추론 | o1-mini | 추론 특화 |
+| 복잡한 추론 | GPT-6.3 Astra 또는 Claude Opus 5.6 | 추론 특화 |
 
 ### 성능/비용 매트릭스
 
 ```
        낮은 비용 ←─────────────────→ 높은 비용
            │                              │
-높은 성능  │  Claude Sonnet 4      GPT-4o │
-           │  Gemini 1.5 Pro              │
+높은 성능  │  Claude Sonnet 5.6  GPT-6.3 Astra │
+           │  Gemini 4 Neon      Claude Opus 5.6 │
            │                              │
-낮은 성능  │  GPT-4o mini         o1      │
-           │  Gemini Flash        GPT-4   │
+낮은 성능  │  GPT-6 Luna         GPT-6.2 Sol │
+           │  Gemini 3.5 Flash-Lite        │
            │  Ollama(로컬)                │
 ```
 
@@ -191,26 +193,30 @@ phi3:mini      → 초경량, 4GB RAM으로 가능
 ### 2. 실제 비용 예시 (참고용, 변동 가능)
 
 ```
-GPT-4o:
-  입력: $2.50 / 1M 토큰
+GPT-6.3 Astra:
+  입력: $8.00 / 1M 토큰
+  출력: $40.00 / 1M 토큰
+
+GPT-6.2 Sol:
+  입력: $2.00 / 1M 토큰
   출력: $10.00 / 1M 토큰
 
-GPT-4o mini:
-  입력: $0.15 / 1M 토큰
-  출력: $0.60 / 1M 토큰
+GPT-6 Luna:
+  입력: $0.10 / 1M 토큰
+  출력: $0.50 / 1M 토큰
 
-Claude Sonnet 4:
-  입력: $3.00 / 1M 토큰
-  출력: $15.00 / 1M 토큰
+Claude Sonnet 5.6:
+  입력: $2.00 / 1M 토큰
+  출력: $10.00 / 1M 토큰
 ```
 
 ### 3. 비용 절약 전략
 
 **전략 1: 모델 티어링**
 ```
-단순 분류/추출 → GPT-4o mini (저렴)
-복잡한 분석   → GPT-4o (중간)
-창의적 작업   → Claude Sonnet 4 (필요할 때만)
+단순 분류/추출 → GPT-6 Luna (저렴)
+일반 작업     → GPT-6.2 Sol 또는 Gemini Helium (중간)
+복잡한 추론   → GPT-6.3 Astra 또는 Claude Opus 5.6 (필요할 때만)
 ```
 
 **전략 2: 프롬프트 최적화**
@@ -235,7 +241,7 @@ n8n: 실행 로그에서 토큰 수 확인 가능
 
 **전략 5: 테스트는 저렴한 모델로**
 ```
-개발/테스트: GPT-4o mini 또는 Ollama 사용
+개발/테스트: GPT-6 Luna 또는 Ollama 사용
 프로덕션: 필요한 경우에만 고성능 모델로 전환
 ```
 
@@ -293,7 +299,7 @@ Anthropic Claude는 반복 사용되는 프롬프트 앞부분을 캐시에 저�
 ```javascript
 // HTTP Request 노드로 직접 API 호출 시 캐싱 활성화
 {
-  "model": "claude-sonnet-4-5",
+  "model": "claude-sonnet-5-6",
   "system": [
     {
       "type": "text",
@@ -329,21 +335,23 @@ n8n에서는 여러 AI를 함께 사용할 수 있습니다.
 ```
 [입력 텍스트]
      ↓
-[GPT-4o mini로 1차 분류]  (저렴한 비용)
+[GPT-6 Luna로 1차 분류]  (저렴한 비용)
      ↓
 [일반 문의] → [Rule-based 처리]
-[복잡한 문의] → [Claude Sonnet 4로 정교한 답변]
-[이미지 포함] → [GPT-4o로 이미지+텍스트 처리]
+[복잡한 문의] → [Claude Sonnet 5.6으로 정교한 답변]
+[이미지 포함] → [GPT-6.1 Terra로 이미지+텍스트 처리]
 ```
 
 ## 핵심 요약
 
 - OpenAI, Anthropic, Google AI 모두 n8n Credentials에서 간단히 연동
-- 일반 작업: GPT-4o mini 또는 Gemini Flash로 비용 절약
-- 긴 문서: Claude Sonnet 4의 200K 컨텍스트 활용
+- 일반 작업: GPT-6.2 Sol 또는 Gemini Helium으로 비용 절약
+- 긴 문서: Claude Sonnet 5.6의 100만 토큰 컨텍스트 활용
 - 보안 데이터: Ollama로 로컬 실행
 - 토큰 = 비용이므로 프롬프트를 간결하게, 작업에 맞는 모델 선택
 - 좋은 프롬프트: 역할 부여 + 출력 형식 지정 + Few-shot 예시 + 제약 조건
 - Claude 캐시 프리픽스로 반복 시스템 프롬프트 비용 최대 90% 절약
 
 **다음 레슨**: AI Agent 노드를 활용해 실제 에이전트를 만드는 방법을 배웁니다.
+
+기준일 2026년 12월 25일. 모델 이름과 가격은 OpenAI 가격표, Anthropic Models overview, Google AI Studio 요금 문서에서 확인했습니다.

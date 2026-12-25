@@ -2,7 +2,7 @@ Docker로 설치한 n8n을 업데이트하는 일은 컨테이너를 새 이미�
 
 ## 1. 현재 버전과 대상 버전 확인
 
-에디터 좌측 하단의 버전 표시나 About 화면에서 지금 버전을 확인합니다. 2026년 12월 기준 안정 버전은 3.5.4이고, 베타는 3.6.0입니다. n8n은 대개 매주 마이너 버전을 내므로, 한 번에 여러 버전을 건너뛰기보다 두세 달 주기로 따라가는 편이 안전합니다.
+에디터 좌측 하단의 버전 표시나 About 화면에서 지금 버전을 확인합니다. 2026년 12월 25일 기준 안정 버전은 3.7.6이고, 프리릴리스는 3.8.2입니다. n8n은 대개 매주 마이너 버전을 내므로, 한 번에 여러 버전을 건너뛰기보다 두세 달 주기로 따라가는 편이 안전합니다.
 
 릴리스 노트에서 breaking changes를 먼저 봅니다. 3.0처럼 큰 변경이 있으면 업그레이드 도구의 Migration Report를 먼저 돌립니다. 절차는 11-02에 정리해 두었습니다.
 
@@ -32,7 +32,7 @@ services:
 ```
 
 ```
-N8N_VERSION=3.5.4
+N8N_VERSION=3.7.6
 ```
 
 이미지 이름은 문서에 따라 `n8nio/n8n`으로 적혀 있고, 배포용 Compose 예시는 `docker.n8n.io/n8nio/n8n`을 쓰기도 합니다. 새로 바꾸지 말고 지금 쓰는 이미지 줄을 그대로 두고 태그만 고정하는 편이 안전합니다.
@@ -48,12 +48,12 @@ docker compose logs -f n8n
 로그에서 마이그레이션이 끝나고 `Editor is now accessible via` 같은 문구가 나오면 준비된 것입니다. `docker run`으로 직접 띄웠다면 아래 순서입니다. 실행 옵션(포트, 볼륨, 환경 변수)을 그대로 다시 적어야 하므로 메모해 둡니다.
 
 ```bash
-docker pull n8nio/n8n:3.5.4
+docker pull n8nio/n8n:3.7.6
 docker stop n8n
 docker rm n8n
 docker run -d --name n8n -p 5678:5678 \
   -e GENERIC_TIMEZONE="Asia/Seoul" -e TZ="Asia/Seoul" \
-  -v n8n_data:/home/node/.n8n n8nio/n8n:3.5.4
+  -v n8n_data:/home/node/.n8n n8nio/n8n:3.7.6
 ```
 
 ## 5. 확인
@@ -107,4 +107,4 @@ docker run -d --name n8n -p 5678:5678 \
 - n8n Docs — Docker Compose 설치: https://docs.n8n.io/deploy/host-n8n/install-options/install-using-docker-compose/
 - n8n GitHub Releases: https://github.com/n8n-io/n8n/releases
 
-기준일 2026년 12월 9일. 안정 버전 3.5.4, 베타 3.6.0은 n8n 문서에 표시된 값입니다.
+기준일 2026년 12월 25일. 안정 버전 3.7.6과 프리릴리스 3.8.2는 n8n GitHub Releases에서 확인한 값입니다(2026년 12월 24일 공개).
