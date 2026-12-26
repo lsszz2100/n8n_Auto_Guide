@@ -4,6 +4,8 @@
 
 n8n 설치부터 AI 에이전트까지, 101개 페이지로 따라 만드는 한국어 실습서
 
+[![GitHub stars](https://img.shields.io/github/stars/lsszz2100/n8n_Auto_Guide?style=social)](https://github.com/lsszz2100/n8n_Auto_Guide/stargazers) [![GitHub forks](https://img.shields.io/github/forks/lsszz2100/n8n_Auto_Guide?style=social)](https://github.com/lsszz2100/n8n_Auto_Guide/forks)
+
 ## 이 책에서 얻는 것 세 줄
 
 - n8n을 Cloud, Docker, npm 중 내 환경에 맞게 설치하고 첫 워크플로를 30분 안에 돌립니다.
@@ -93,3 +95,7 @@ n8n은 서버에 직접 설치하면 워크플로우 수에 제한 없이 쓸 �
 단톡방 입장과 1:1 문의: https://open.kakao.com/o/s4OEqBai
 
 wikidocs.net에서 온라인으로 읽기: https://wikidocs.net/book/19485
+
+---
+
+⭐ 이 책이 도움이 되었다면 저장소에 **[Star](https://github.com/lsszz2100/n8n_Auto_Guide/stargazers)** 를 눌러 주세요. 오류 제보·개선 제안은 [Issues](https://github.com/lsszz2100/n8n_Auto_Guide/issues)로 남겨 주시면 확인하겠습니다.

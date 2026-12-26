@@ -6,6 +6,8 @@ A 101-page Korean hands-on book that takes you from installing n8n to running AI
 
 > **Language note** — the book is written in Korean. The full text is free to read on WikiDocs ([book/19485](https://wikidocs.net/book/19485)); this README is the English introduction.
 
+[![GitHub stars](https://img.shields.io/github/stars/lsszz2100/n8n_Auto_Guide?style=social)](https://github.com/lsszz2100/n8n_Auto_Guide/stargazers) [![GitHub forks](https://img.shields.io/github/forks/lsszz2100/n8n_Auto_Guide?style=social)](https://github.com/lsszz2100/n8n_Auto_Guide/forks)
+
 ## What you get in three lines
 
 - Install n8n the way that fits your environment — Cloud, Docker or npm — and run your first workflow within 30 minutes.
@@ -91,3 +93,7 @@ Every book below can be read free on WikiDocs and is also sold as an ebook.
 - [Pickle Beginner Automation Project: Blog Edition](https://wikidocs.net/book/22343) — ₩6,000 · [Yes24](https://www.yes24.com/product/goods/203153790) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013904033)
 - [Pickle Beginner Automation Project: Shorts Edition](https://wikidocs.net/book/22358) — ₩6,000 · [Yes24](https://www.yes24.com/product/goods/203153793) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013904050)
 - [Android Apps by Talking: Vibe Coding with Google AI Studio](https://wikidocs.net/book/22421) — ₩6,000 · [Yes24](https://www.yes24.com/product/goods/203297514) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013916286)
+
+---
+
+⭐ If this book helps your automation work, please **[star the repository](https://github.com/lsszz2100/n8n_Auto_Guide/stargazers)**. Corrections and suggestions are welcome in [Issues](https://github.com/lsszz2100/n8n_Auto_Guide/issues).
